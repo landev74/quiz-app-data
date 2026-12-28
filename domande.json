@@ -1,0 +1,67 @@
+{
+  "version": "1.0.0",
+  "categories": [
+	{ "id": "personaggi", "name": "Personaggi Biblici", "color": "#3498db" },
+	{ "id": "geografia", "name": "Geografia Biblica", "color": "#2ecc71" },
+	{ "id": "storia_tdg", "name": "Storia dei Testimoni di Geova", "color": "#9b59b6" },
+	{ "id": "oggetti", "name": "Oggetti e Simboli", "color": "#e67e22" },
+	{ "id": "date", "name": "Date ed Eventi", "color": "#e74c3c" },
+	{ "id": "scritture", "name": "Traduzione del Nuovo Mondo", "color": "#f1c40f" }
+  ],
+  "questions": [
+	{
+	  "id": "q_001",
+	  "category_id": "geografia",
+	  "difficulty": "facile",
+	  "question": "Quale monte si trova a sud-est della piana di Izreel e fu teatro della vittoria di Gedeone?",
+	  "options": ["Monte Carmelo", "Monte More", "Monte Tabor", "Monte Ghilboa"],
+	  "correct_index": 1,
+	  "source": "Giudici 7:1 (TNM) - jw.org"
+	},
+	{
+	  "id": "q_002",
+	  "category_id": "personaggi",
+	  "difficulty": "facile",
+	  "question": "Quale profeta fu gettato nella fossa dei leoni durante il regno di Dario il Medo?",
+	  "options": ["Ezechiele", "Isaia", "Daniele", "Geremia"],
+	  "correct_index": 2,
+	  "source": "Daniele 6:16 (TNM) - jw.org"
+	},
+	{
+	  "id": "q_003",
+	  "category_id": "storia_tdg",
+	  "difficulty": "facile",
+	  "question": "In che anno fu adottato il nome 'Testimoni di Geova'?",
+	  "options": ["1914", "1919", "1931", "1935"],
+	  "correct_index": 2,
+	  "source": "jw.org - Storia dei Testimoni di Geova"
+	},
+	{
+	  "id": "q_004",
+	  "category_id": "oggetti",
+	  "difficulty": "media",
+	  "question": "Quale oggetto era custodito insieme alle tavole della Legge nell'Arca del Patto?",
+	  "options": ["Una giara d'oro con la manna", "La fionda di Davide", "La tunica di Giuseppe", "Un rotolo di Isaia"],
+	  "correct_index": 0,
+	  "source": "Ebrei 9:4 (TNM) - jw.org"
+	},
+	{
+	  "id": "q_005",
+	  "category_id": "date",
+	  "difficulty": "media",
+	  "question": "Per quanti anni gli israeliti vagarono nel deserto prima di entrare nella Terra Promessa?",
+	  "options": ["20 anni", "30 anni", "40 anni", "70 anni"],
+	  "correct_index": 2,
+	  "source": "Numeri 14:33 (TNM) - jw.org"
+	},
+	{
+	  "id": "q_006",
+	  "category_id": "scritture",
+	  "difficulty": "facile",
+	  "question": "Quale libro apre le Scritture Greche Cristiane nella Traduzione del Nuovo Mondo?",
+	  "options": ["Atti", "Matteo", "Giovanni", "Marco"],
+	  "correct_index": 1,
+	  "source": "Traduzione del Nuovo Mondo (TNM)"
+	}
+  ]
+}
