@@ -1,0 +1,5413 @@
+{
+  "version": "1.0.0",
+  "categories": [
+    { "id": "personaggi", "name": "Personaggi Biblici", "color": "#3498db" },
+    { "id": "geografia", "name": "Geografia Biblica", "color": "#2ecc71" },
+    { "id": "storia_tdg", "name": "Storia dei Testimoni di Geova", "color": "#9b59b6" },
+    { "id": "oggetti", "name": "Oggetti e Simboli", "color": "#e67e22" },
+    { "id": "date", "name": "Date ed Eventi", "color": "#e74c3c" },
+    { "id": "scritture", "name": "Traduzione del Nuovo Mondo", "color": "#f1c40f" }
+  ],
+  "questions": [
+    {
+      "id": "q_001",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Quale monte si trova a sud-est della piana di Izreel e fu teatro della vittoria di Gedeone?",
+      "options": ["Monte Carmelo", "Monte More", "Monte Tabor", "Monte Ghilboa"],
+      "correct_index": 1,
+      "source": "Giudici 7:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_002",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale profeta fu gettato nella fossa dei leoni durante il regno di Dario il Medo?",
+      "options": ["Ezechiele", "Isaia", "Daniele", "Geremia"],
+      "correct_index": 2,
+      "source": "Daniele 6:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_003",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "In che anno fu adottato il nome 'Testimoni di Geova'?",
+      "options": ["1914", "1919", "1931", "1935"],
+      "correct_index": 2,
+      "source": "jw.org - Storia dei Testimoni di Geova"
+    },
+    {
+      "id": "q_004",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale oggetto era custodito insieme alle tavole della Legge nell'Arca del Patto?",
+      "options": ["Una giara d'oro con la manna", "La fionda di Davide", "La tunica di Giuseppe", "Un rotolo di Isaia"],
+      "correct_index": 0,
+      "source": "Ebrei 9:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_005",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Per quanti anni gli israeliti vagarono nel deserto prima di entrare nella Terra Promessa?",
+      "options": ["20 anni", "30 anni", "40 anni", "70 anni"],
+      "correct_index": 2,
+      "source": "Numeri 14:33 (TNM) - jw.org"
+    },
+    {
+      "id": "q_006",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro apre le Scritture Greche Cristiane nella Traduzione del Nuovo Mondo?",
+      "options": ["Atti", "Matteo", "Giovanni", "Marco"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM)"
+    },
+    {
+      "id": "q_007",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Quale fiume attraversarono gli israeliti su terreno asciutto per entrare nella Terra Promessa?",
+      "options": ["Nilo", "Giordano", "Eufrate", "Chison"],
+      "correct_index": 1,
+      "source": "Giosuè 3:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_008",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Su quale monte Mosè ricevette la Legge?",
+      "options": ["Sinai", "Nebo", "Carmelo", "Ermon"],
+      "correct_index": 0,
+      "source": "Esodo 19:20; 31:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_009",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città della Galilea Gesù compì il suo primo miracolo?",
+      "options": ["Nazaret", "Capernaum", "Cana", "Betsaida"],
+      "correct_index": 2,
+      "source": "Giovanni 2:1, 11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_010",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Verso quale città era diretto Saulo quando gli apparve Gesù?",
+      "options": ["Antiochia", "Gerusalemme", "Tarso", "Damasco"],
+      "correct_index": 3,
+      "source": "Atti 9:3-5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_011",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città i discepoli furono chiamati cristiani per la prima volta?",
+      "options": ["Antiochia", "Efeso", "Corinto", "Roma"],
+      "correct_index": 0,
+      "source": "Atti 11:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_012",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi sconfisse il gigante Golia?",
+      "options": ["Saul", "Gionatan", "Davide", "Sansone"],
+      "correct_index": 2,
+      "source": "1 Samuele 17:50 (TNM) - jw.org"
+    },
+    {
+      "id": "q_013",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale apostolo era un esattore di tasse prima di seguire Gesù?",
+      "options": ["Pietro", "Matteo", "Andrea", "Filippo"],
+      "correct_index": 1,
+      "source": "Matteo 9:9; 10:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_014",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi disse a Naomi: «Il tuo popolo sarà il mio popolo»?",
+      "options": ["Orpa", "Ester", "Abigail", "Rut"],
+      "correct_index": 3,
+      "source": "Rut 1:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_015",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale uomo visse 969 anni?",
+      "options": ["Metusela", "Adamo", "Noè", "Iared"],
+      "correct_index": 0,
+      "source": "Genesi 5:27 (TNM) - jw.org"
+    },
+    {
+      "id": "q_016",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale discepola di Ioppe fu risuscitata da Pietro?",
+      "options": ["Lidia", "Tabita", "Priscilla", "Febe"],
+      "correct_index": 1,
+      "source": "Atti 9:36-41 (TNM) - jw.org"
+    },
+    {
+      "id": "q_017",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Con quale nome erano conosciuti i Testimoni di Geova prima del 1931?",
+      "options": ["Studenti Biblici", "Discepoli del Regno", "Amici della Bibbia", "Evangelizzatori"],
+      "correct_index": 0,
+      "source": "jw.org - La nascita del Regno in cielo (wol.jw.org)"
+    },
+    {
+      "id": "q_018",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno uscì il primo numero della Torre di Guardia?",
+      "options": ["1870", "1879", "1891", "1914"],
+      "correct_index": 1,
+      "source": "jw.org - La nascita del Regno in cielo (wol.jw.org)"
+    },
+    {
+      "id": "q_019",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città fu adottato nel 1931 il nome «Testimoni di Geova»?",
+      "options": ["Brooklyn", "Pittsburgh", "Columbus", "Cedar Point"],
+      "correct_index": 2,
+      "source": "jw.org - Perché siamo conosciuti come testimoni di Geova (wol.jw.org)"
+    },
+    {
+      "id": "q_020",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno iniziò la Scuola biblica di Galaad?",
+      "options": ["1919", "1935", "1950", "1943"],
+      "correct_index": 3,
+      "source": "jw.org - Scuole teocratiche che preparano a predicare e insegnare"
+    },
+    {
+      "id": "q_021",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Con quale nome era inizialmente conosciuta la rivista oggi chiamata Svegliatevi!?",
+      "options": ["L'Età d'Oro", "Consolazione", "L'Araldo del Mattino", "Il Regno"],
+      "correct_index": 0,
+      "source": "jw.org - La nascita del Regno in cielo (wol.jw.org)"
+    },
+    {
+      "id": "q_022",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale segno indicò la promessa di Dio di non distruggere più la terra con un diluvio?",
+      "options": ["Una colomba", "Un arcobaleno", "Una stella", "Un ramo d'olivo"],
+      "correct_index": 1,
+      "source": "Genesi 9:13-15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_023",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa prese Davide dalla valle del torrente per affrontare Golia?",
+      "options": ["Tre frecce", "Una lancia", "Cinque pietre lisce", "Sette sassi"],
+      "correct_index": 2,
+      "source": "1 Samuele 17:40 (TNM) - jw.org"
+    },
+    {
+      "id": "q_024",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Per quanti pezzi d'argento Giuda tradì Gesù?",
+      "options": ["10", "20", "40", "30"],
+      "correct_index": 3,
+      "source": "Matteo 26:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_025",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa usarono i 300 uomini di Gedeone, oltre alle torce?",
+      "options": ["Corni e grosse giare", "Spade e scudi", "Archi e frecce", "Fionde e bastoni"],
+      "correct_index": 0,
+      "source": "Giudici 7:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_026",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa fu messo nel pettorale del giudizio del sommo sacerdote?",
+      "options": ["La manna", "Gli Urim e i Tummim", "La verga di Aronne", "Le tavole della Legge"],
+      "correct_index": 1,
+      "source": "Esodo 28:30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_027",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Per quanti giorni e notti cadde la pioggia del Diluvio?",
+      "options": ["7", "12", "40", "150"],
+      "correct_index": 2,
+      "source": "Genesi 7:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_028",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanto tempo rimase Giona nel ventre del pesce?",
+      "options": ["1 giorno e 1 notte", "2 giorni e 2 notti", "7 giorni e 7 notti", "3 giorni e 3 notti"],
+      "correct_index": 3,
+      "source": "Giona 1:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_029",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "In quale giorno del mese di nisan si celebrava la Pasqua?",
+      "options": ["14", "1", "10", "21"],
+      "correct_index": 0,
+      "source": "Levitico 23:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_030",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Durante quale festa fu versato lo spirito santo nel 33 E.V.?",
+      "options": ["Pasqua", "Pentecoste", "Capanne", "Purim"],
+      "correct_index": 1,
+      "source": "Atti 2:1-4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_031",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "In quale anno dopo l'uscita dall'Egitto Salomone iniziò a costruire il tempio?",
+      "options": ["300°", "400°", "480°", "600°"],
+      "correct_index": 2,
+      "source": "1 Re 6:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_032",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Qual è l'ultimo libro della Bibbia nella Traduzione del Nuovo Mondo?",
+      "options": ["Giuda", "Atti", "Ebrei", "Rivelazione"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_033",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale nome divino si legge in Salmo 83:18?",
+      "options": ["Geova", "Emmanuele", "Adonai", "Sion"],
+      "correct_index": 0,
+      "source": "Salmo 83:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_034",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Da quanti libri è composta la Bibbia nella Traduzione del Nuovo Mondo?",
+      "options": ["39", "66", "73", "27"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_035",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Qual è l'ultimo libro delle Scritture Ebraiche nella Traduzione del Nuovo Mondo?",
+      "options": ["Zaccaria", "Daniele", "Malachia", "2 Cronache"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_036",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Secondo 2 Timoteo 3:16, tutta la Scrittura è...",
+      "options": ["antica", "profetica", "sacerdotale", "ispirata da Dio"],
+      "correct_index": 3,
+      "source": "2 Timoteo 3:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_037",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Dove si fermò l'arca di Noè?",
+      "options": ["Monte Nebo", "Monti dell'Ararat", "Monte Sinai", "Monti del Libano"],
+      "correct_index": 1,
+      "source": "Genesi 8:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_038",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale giardino Dio pose il primo uomo?",
+      "options": ["Saron", "Getsemani", "Ghilgal", "Eden"],
+      "correct_index": 3,
+      "source": "Genesi 2:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_039",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città nacque Gesù?",
+      "options": ["Gerusalemme", "Nazaret", "Betlemme", "Ebron"],
+      "correct_index": 2,
+      "source": "Matteo 2:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_040",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città crebbe Gesù?",
+      "options": ["Cana", "Betania", "Gerico", "Nazaret"],
+      "correct_index": 3,
+      "source": "Luca 4:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_041",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Di quale città caddero le mura dopo la marcia degli israeliti?",
+      "options": ["Ai", "Sodoma", "Gerico", "Azor"],
+      "correct_index": 2,
+      "source": "Giosuè 6:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_042",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale fiume fu battezzato Gesù?",
+      "options": ["Nilo", "Iabboc", "Giordano", "Tigri"],
+      "correct_index": 2,
+      "source": "Matteo 3:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_043",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "A quale città fu mandato Giona a predicare?",
+      "options": ["Babilonia", "Tiro", "Damasco", "Ninive"],
+      "correct_index": 3,
+      "source": "Giona 1:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_044",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Quale mare fu diviso davanti agli israeliti?",
+      "options": ["Mar Rosso", "Mar Morto", "Mar Grande", "Mare di Galilea"],
+      "correct_index": 0,
+      "source": "Esodo 15:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_045",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale paese Giuseppe divenne un alto governante?",
+      "options": ["Egitto", "Persia", "Moab", "Assiria"],
+      "correct_index": 0,
+      "source": "Genesi 41:41 (TNM) - jw.org"
+    },
+    {
+      "id": "q_046",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città risiedeva Lazzaro?",
+      "options": ["Emmaus", "Betania", "Betfage", "Nain"],
+      "correct_index": 1,
+      "source": "Giovanni 11:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_047",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Su quale monte Elia affrontò i profeti di Baal?",
+      "options": ["Ghilboa", "Carmelo", "Sion", "Tabor"],
+      "correct_index": 1,
+      "source": "1 Re 18:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_048",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Da quale monte Mosè vide la Terra Promessa prima di morire?",
+      "options": ["Hor", "Ermon", "Oreb", "Nebo"],
+      "correct_index": 3,
+      "source": "Deuteronomio 34:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_049",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Da quale città partì Abramo, detta «dei caldei»?",
+      "options": ["Susa", "Ninive", "Ur", "Accad"],
+      "correct_index": 2,
+      "source": "Genesi 11:31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_050",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Abraamo seppellì Sara, nella grotta di Macpela lì vicino?",
+      "options": ["Ebron", "Beer-Seba", "Sichem", "Betel"],
+      "correct_index": 0,
+      "source": "Genesi 23:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_051",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Su quale isola fu confinato l'apostolo Giovanni?",
+      "options": ["Patmos", "Malta", "Creta", "Cipro"],
+      "correct_index": 0,
+      "source": "Rivelazione 1:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_052",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Su quale isola approdò Paolo dopo il naufragio?",
+      "options": ["Rodi", "Cipro", "Creta", "Malta"],
+      "correct_index": 3,
+      "source": "Atti 28:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_053",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Di quale città era originario Saulo?",
+      "options": ["Iconio", "Listra", "Antiochia", "Tarso"],
+      "correct_index": 3,
+      "source": "Atti 22:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_054",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Paolo vide l'altare «A un Dio Sconosciuto»?",
+      "options": ["Atene", "Efeso", "Corinto", "Filippi"],
+      "correct_index": 0,
+      "source": "Atti 17:22, 23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_055",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Paolo e Sila furono liberati dopo un terremoto in carcere?",
+      "options": ["Filippi", "Berea", "Tessalonica", "Derbe"],
+      "correct_index": 0,
+      "source": "Atti 16:12, 26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_056",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Di quale città si dice che gli abitanti esaminavano attentamente le Scritture?",
+      "options": ["Efeso", "Corinto", "Berea", "Roma"],
+      "correct_index": 2,
+      "source": "Atti 17:10, 11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_057",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città c'era il tempio di Artemide al centro di un tumulto?",
+      "options": ["Atene", "Pergamo", "Smirne", "Efeso"],
+      "correct_index": 3,
+      "source": "Atti 19:34, 35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_058",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Verso quale villaggio camminavano due discepoli quando Gesù risorto si unì a loro?",
+      "options": ["Betania", "Nain", "Cana", "Emmaus"],
+      "correct_index": 3,
+      "source": "Luca 24:13-15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_059",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Gesù risuscitò il figlio di una vedova?",
+      "options": ["Capernaum", "Corazin", "Nain", "Gerico"],
+      "correct_index": 2,
+      "source": "Luca 7:11-15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_060",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Zaccheo salì su un albero per vedere Gesù?",
+      "options": ["Sicar", "Gerico", "Tiberiade", "Nazaret"],
+      "correct_index": 1,
+      "source": "Luca 19:1-4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_061",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Vicino a quale città Gesù parlò con una samaritana al pozzo?",
+      "options": ["Cana", "Sicar", "Ioppe", "Betsaida"],
+      "correct_index": 1,
+      "source": "Giovanni 4:5-7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_062",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Come si chiama il luogo dove Gesù pregò la notte dell'arresto?",
+      "options": ["Gabbata", "Getsemani", "Golgota", "Siloe"],
+      "correct_index": 1,
+      "source": "Matteo 26:36 (TNM) - jw.org"
+    },
+    {
+      "id": "q_063",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Cosa significa «Golgota»?",
+      "options": ["Luogo del Teschio", "Porta delle Pecore", "Monte degli Ulivi", "Casa del Pane"],
+      "correct_index": 0,
+      "source": "Matteo 27:33 (TNM) - jw.org"
+    },
+    {
+      "id": "q_064",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale piscina Gesù mandò un cieco a lavarsi?",
+      "options": ["Betzata", "Gabaon", "Ebron", "Siloam"],
+      "correct_index": 3,
+      "source": "Giovanni 9:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_065",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Da quale porto Giona si imbarcò per fuggire?",
+      "options": ["Tiro", "Cesarea", "Ioppe", "Sidone"],
+      "correct_index": 2,
+      "source": "Giona 1:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_066",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città viveva il centurione Cornelio?",
+      "options": ["Ioppe", "Lidda", "Cesarea", "Samaria"],
+      "correct_index": 2,
+      "source": "Atti 10:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_067",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale paese si rifugiarono Giuseppe, Maria e Gesù?",
+      "options": ["Edom", "Egitto", "Moab", "Siria"],
+      "correct_index": 1,
+      "source": "Matteo 2:13, 14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_068",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale pianura fu eretta l'immagine d'oro di Nabucodonosor?",
+      "options": ["Moab", "Dura", "Saron", "Izreel"],
+      "correct_index": 1,
+      "source": "Daniele 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_069",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città fu costruita una torre quando Geova confuse la lingua?",
+      "options": ["Ninive", "Ur", "Babele", "Accad"],
+      "correct_index": 2,
+      "source": "Genesi 11:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_070",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Da dove veniva la regina che andò a mettere alla prova Salomone?",
+      "options": ["Etiopia", "Seba", "Persia", "Tiro"],
+      "correct_index": 1,
+      "source": "1 Re 10:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_071",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Dove incontrò Saul la medium?",
+      "options": ["En-Dor", "Gabaa", "Rama", "En-Ghedi"],
+      "correct_index": 0,
+      "source": "1 Samuele 28:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_072",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale regione Davide risparmiò Saul in una grotta?",
+      "options": ["En-Ghedi", "Adullam", "Carmelo", "Zif"],
+      "correct_index": 0,
+      "source": "1 Samuele 24:1-4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_073",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale città Geroboamo pose uno dei vitelli d'oro, oltre a Dan?",
+      "options": ["Samaria", "Ghilgal", "Sichem", "Betel"],
+      "correct_index": 3,
+      "source": "1 Re 12:28, 29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_074",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Quale re fondò la città di Samaria comprando il monte?",
+      "options": ["Baasa", "Acab", "Omri", "Ieu"],
+      "correct_index": 2,
+      "source": "1 Re 16:23, 24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_075",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Presso quale torrente Elia fu nutrito dai corvi?",
+      "options": ["Chidron", "Arnon", "Cherit", "Chison"],
+      "correct_index": 2,
+      "source": "1 Re 17:3-6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_076",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale città Elia fu ospitato da una vedova?",
+      "options": ["Zarefat", "Sunem", "Gat", "Tiro"],
+      "correct_index": 0,
+      "source": "1 Re 17:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_077",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "A quale città apparteneva il gigante Golia?",
+      "options": ["Ecron", "Ascalon", "Gaza", "Gat"],
+      "correct_index": 3,
+      "source": "1 Samuele 17:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_078",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Naaman preferiva al Giordano due fiumi di Damasco: l'Abana e quale altro?",
+      "options": ["Eufrate", "Farpar", "Chebar", "Ulai"],
+      "correct_index": 1,
+      "source": "2 Re 5:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_079",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Presso quale fiume Ezechiele ricevette visioni in Babilonia?",
+      "options": ["Tigri", "Chebar", "Ulai", "Ahava"],
+      "correct_index": 1,
+      "source": "Ezechiele 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_080",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Quale valle separa Gerusalemme dal Monte degli Ulivi?",
+      "options": ["Chidron", "Hinnom", "Acor", "Ela"],
+      "correct_index": 0,
+      "source": "Giovanni 18:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_081",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi fu il primo uomo?",
+      "options": ["Set", "Noè", "Adamo", "Enoc"],
+      "correct_index": 2,
+      "source": "Genesi 2:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_082",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi costruì l'arca?",
+      "options": ["Abraamo", "Lot", "Mosè", "Noè"],
+      "correct_index": 3,
+      "source": "Genesi 6:13, 14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_083",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi uccise suo fratello Abele?",
+      "options": ["Esaù", "Set", "Lamec", "Caino"],
+      "correct_index": 3,
+      "source": "Genesi 4:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_084",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "La moglie di chi diventò una colonna di sale?",
+      "options": ["Giobbe", "Lot", "Noè", "Aronne"],
+      "correct_index": 1,
+      "source": "Genesi 19:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_085",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi ebbe in dono da suo padre una veste speciale?",
+      "options": ["Ruben", "Beniamino", "Giuda", "Giuseppe"],
+      "correct_index": 3,
+      "source": "Genesi 37:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_086",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi guidò gli israeliti fuori dall'Egitto?",
+      "options": ["Caleb", "Gedeone", "Giosuè", "Mosè"],
+      "correct_index": 3,
+      "source": "Esodo 3:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_087",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi successe a Mosè come guida di Israele?",
+      "options": ["Giosuè", "Aronne", "Caleb", "Samuele"],
+      "correct_index": 0,
+      "source": "Giosuè 1:1, 2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_088",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi perse la forza quando gli furono tagliati i capelli?",
+      "options": ["Iefte", "Absalom", "Saul", "Sansone"],
+      "correct_index": 3,
+      "source": "Giudici 16:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_089",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi fu il primo re d'Israele?",
+      "options": ["Davide", "Samuele", "Salomone", "Saul"],
+      "correct_index": 3,
+      "source": "1 Samuele 10:24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_090",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale re chiese saggezza a Dio?",
+      "options": ["Giosia", "Salomone", "Davide", "Ezechia"],
+      "correct_index": 1,
+      "source": "1 Re 3:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_091",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi era la madre di Gesù?",
+      "options": ["Maria", "Salome", "Marta", "Elisabetta"],
+      "correct_index": 0,
+      "source": "Matteo 1:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_092",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi battezzò Gesù?",
+      "options": ["Pietro", "Filippo", "Andrea", "Giovanni il Battezzatore"],
+      "correct_index": 3,
+      "source": "Matteo 3:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_093",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi rinnegò Gesù tre volte?",
+      "options": ["Pietro", "Giuda", "Giacomo", "Tommaso"],
+      "correct_index": 0,
+      "source": "Matteo 26:75 (TNM) - jw.org"
+    },
+    {
+      "id": "q_094",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale regina salvò il suo popolo dal complotto di Aman?",
+      "options": ["Izebel", "Ester", "Atalia", "Vasti"],
+      "correct_index": 1,
+      "source": "Ester 7:3-6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_095",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il fratello di Mosè?",
+      "options": ["Fineas", "Core", "Aronne", "Cur"],
+      "correct_index": 2,
+      "source": "Esodo 4:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_096",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi nascose le spie a Gerico?",
+      "options": ["Dalila", "Raab", "Debora", "Iael"],
+      "correct_index": 1,
+      "source": "Giosuè 2:1-4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_097",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale profetessa giudicava Israele sotto una palma?",
+      "options": ["Debora", "Anna", "Culda", "Miriam"],
+      "correct_index": 0,
+      "source": "Giudici 4:4, 5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_098",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era la madre di Samuele?",
+      "options": ["Anna", "Sara", "Peninna", "Noemi"],
+      "correct_index": 0,
+      "source": "1 Samuele 1:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_099",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il figlio di Saul e amico di Davide?",
+      "options": ["Absalom", "Gionatan", "Abner", "Is-Boset"],
+      "correct_index": 1,
+      "source": "1 Samuele 18:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_100",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale profeta rimproverò Davide per il peccato con Betsabea?",
+      "options": ["Samuele", "Natan", "Ahia", "Gad"],
+      "correct_index": 1,
+      "source": "2 Samuele 12:1-7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_101",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale profeta fu portato in cielo in un turbine di vento?",
+      "options": ["Eliseo", "Isaia", "Elia", "Enoc"],
+      "correct_index": 2,
+      "source": "2 Re 2:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_102",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale capo dell'esercito siro guarì dalla lebbra?",
+      "options": ["Sisera", "Naaman", "Azael", "Ben-Adad"],
+      "correct_index": 1,
+      "source": "2 Re 5:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_103",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale uomo di Uz perse tutto ma rimase integro?",
+      "options": ["Elifaz", "Eliu", "Giobbe", "Bildad"],
+      "correct_index": 2,
+      "source": "Giobbe 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_104",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi guidò la ricostruzione delle mura di Gerusalemme?",
+      "options": ["Esdra", "Zorobabele", "Neemia", "Aggeo"],
+      "correct_index": 2,
+      "source": "Neemia 2:17, 18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_105",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale angelo annunciò a Maria la nascita di Gesù?",
+      "options": ["Uriele", "Raffaele", "Gabriele", "Michele"],
+      "correct_index": 2,
+      "source": "Luca 1:26-31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_106",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il padre di Giovanni il Battezzatore?",
+      "options": ["Zaccaria", "Zebedeo", "Giuseppe", "Simeone"],
+      "correct_index": 0,
+      "source": "Luca 1:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_107",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale apostolo voleva vedere per credere alla risurrezione?",
+      "options": ["Bartolomeo", "Filippo", "Andrea", "Tommaso"],
+      "correct_index": 3,
+      "source": "Giovanni 20:24, 25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_108",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi fu scelto per sostituire Giuda Iscariota?",
+      "options": ["Sila", "Barnaba", "Mattia", "Stefano"],
+      "correct_index": 2,
+      "source": "Atti 1:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_109",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi è ricordato come il primo martire cristiano?",
+      "options": ["Pietro", "Stefano", "Antipa", "Giacomo"],
+      "correct_index": 1,
+      "source": "Atti 7:58-60 (TNM) - jw.org"
+    },
+    {
+      "id": "q_110",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale fariseo andò da Gesù di notte?",
+      "options": ["Simone", "Nicodemo", "Gamaliele", "Giairo"],
+      "correct_index": 1,
+      "source": "Giovanni 3:1, 2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_111",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi chiese il corpo di Gesù per seppellirlo?",
+      "options": ["Giuseppe d'Arimatea", "Lazzaro", "Pietro", "Simone di Cirene"],
+      "correct_index": 0,
+      "source": "Matteo 27:57, 58 (TNM) - jw.org"
+    },
+    {
+      "id": "q_112",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale coppia di fabbricanti di tende collaborò con Paolo?",
+      "options": ["Aquila e Priscilla", "Filemone e Appia", "Anania e Saffira", "Andronico e Giunia"],
+      "correct_index": 0,
+      "source": "Atti 18:2, 3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_113",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale giovane cadde da una finestra mentre Paolo parlava?",
+      "options": ["Onesimo", "Tito", "Eutico", "Timoteo"],
+      "correct_index": 2,
+      "source": "Atti 20:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_114",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi era il suocero di Mosè?",
+      "options": ["Ietro", "Labano", "Obed", "Balac"],
+      "correct_index": 0,
+      "source": "Esodo 18:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_115",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Quale giudice mancino uccise il re Eglon?",
+      "options": ["Eud", "Tola", "Samgar", "Otniel"],
+      "correct_index": 0,
+      "source": "Giudici 3:15-21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_116",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi era il nonno di Davide?",
+      "options": ["Iesse", "Salmon", "Boaz", "Obed"],
+      "correct_index": 3,
+      "source": "Rut 4:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_117",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Quale re vide la sua vita prolungata di 15 anni?",
+      "options": ["Ezechia", "Iosafat", "Giosia", "Asa"],
+      "correct_index": 0,
+      "source": "2 Re 20:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_118",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "A quanti anni Ioas diventò re?",
+      "options": ["12", "16", "7", "8"],
+      "correct_index": 2,
+      "source": "2 Re 11:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_119",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi era lo scriba di Geremia?",
+      "options": ["Ghedalia", "Ebed-Melec", "Safan", "Baruc"],
+      "correct_index": 3,
+      "source": "Geremia 36:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_120",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Quale profetessa fu consultata al tempo di Giosia?",
+      "options": ["Anna", "Debora", "Culda", "Noadia"],
+      "correct_index": 2,
+      "source": "2 Re 22:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_121",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "A chi il re Baldassarre chiese di interpretare la scritta sul muro?",
+      "options": ["Sadrac", "Ezechiele", "Mardocheo", "Daniele"],
+      "correct_index": 3,
+      "source": "Daniele 5:13-16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_122",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "A quale servo del sommo sacerdote Pietro tagliò l'orecchio?",
+      "options": ["Alessandro", "Malco", "Rufo", "Demetrio"],
+      "correct_index": 1,
+      "source": "Giovanni 18:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_123",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Quale schiavo fuggitivo Paolo rimandò a Filemone?",
+      "options": ["Tichico", "Onesimo", "Trofimo", "Epafra"],
+      "correct_index": 1,
+      "source": "Filemone 10-12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_124",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Ai piedi di quale maestro fu istruito Saulo?",
+      "options": ["Caiafa", "Nicodemo", "Gamaliele", "Anna"],
+      "correct_index": 2,
+      "source": "Atti 22:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_125",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale uccello tornò da Noè con una foglia d'olivo?",
+      "options": ["Passero", "Corvo", "Aquila", "Colomba"],
+      "correct_index": 3,
+      "source": "Genesi 8:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_126",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa bruciava senza consumarsi quando Dio parlò a Mosè?",
+      "options": ["Un altare", "Un fico", "Un cespuglio spinoso", "Una lampada"],
+      "correct_index": 2,
+      "source": "Esodo 3:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_127",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa sognò Giacobbe, con angeli che salivano e scendevano?",
+      "options": ["Una torre", "Una scalinata", "Una nuvola", "Un carro"],
+      "correct_index": 1,
+      "source": "Genesi 28:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_128",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale cibo Geova provvide nel deserto?",
+      "options": ["Fichi", "Manna", "Datteri", "Orzo"],
+      "correct_index": 1,
+      "source": "Esodo 16:31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_129",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Su che cosa furono scritti i Dieci Comandamenti?",
+      "options": ["Tavole di pietra", "Rotoli di papiro", "Pelli di capra", "Tavolette di legno"],
+      "correct_index": 0,
+      "source": "Esodo 31:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_130",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale idolo fece Aronne nel deserto?",
+      "options": ["Un serpente", "Un vitello", "Un toro alato", "Un leone"],
+      "correct_index": 1,
+      "source": "Esodo 32:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_131",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale strumento suonava Davide per Saul?",
+      "options": ["Tromba", "Flauto", "Tamburello", "Arpa"],
+      "correct_index": 3,
+      "source": "1 Samuele 16:23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_132",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "In che cosa fu adagiato Gesù appena nato?",
+      "options": ["Una cesta", "Una culla", "Una mangiatoia", "Una stuoia"],
+      "correct_index": 2,
+      "source": "Luca 2:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_133",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Con quanti pani Gesù sfamò i 5.000 uomini, insieme a due pesci?",
+      "options": ["5", "7", "2", "12"],
+      "correct_index": 0,
+      "source": "Matteo 14:17-21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_134",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Su quale animale Gesù entrò a Gerusalemme?",
+      "options": ["Mulo", "Asino", "Cavallo", "Cammello"],
+      "correct_index": 1,
+      "source": "Matteo 21:5-7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_135",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che tipo di corona misero in testa a Gesù?",
+      "options": ["D'alloro", "D'oro", "Di spine", "D'olivo"],
+      "correct_index": 2,
+      "source": "Matteo 27:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_136",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa rappresentava il vino durante il Pasto Serale del Signore?",
+      "options": ["La manna", "Il sangue di Gesù", "Lo spirito santo", "Il corpo di Gesù"],
+      "correct_index": 1,
+      "source": "Matteo 26:27, 28 (TNM) - jw.org"
+    },
+    {
+      "id": "q_137",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "In che cosa fu messo Mosè da neonato sul Nilo?",
+      "options": ["Una cesta di papiro", "Un sacco", "Un tronco cavo", "Una giara"],
+      "correct_index": 0,
+      "source": "Esodo 2:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_138",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "In che cosa si trasformò il bastone di Mosè?",
+      "options": ["Spada", "Ramo fiorito", "Colonna di fuoco", "Serpente"],
+      "correct_index": 3,
+      "source": "Esodo 4:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_139",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa spalmarono gli israeliti sugli stipiti la notte della Pasqua?",
+      "options": ["Miele", "Olio", "Sangue", "Calce"],
+      "correct_index": 2,
+      "source": "Esodo 12:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_140",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa li guidava di notte nel deserto?",
+      "options": ["Una colonna di fuoco", "Una stella", "La luna", "Una lampada d'oro"],
+      "correct_index": 0,
+      "source": "Esodo 13:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_141",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fece la verga di Aronne per indicare la scelta di Dio?",
+      "options": ["Germogliò e produsse mandorle", "Fece sgorgare acqua", "Produsse fichi", "Prese fuoco"],
+      "correct_index": 0,
+      "source": "Numeri 17:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_142",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fece Mosè per guarire chi era morso dai serpenti?",
+      "options": ["Un bastone d'argento", "Un incenso", "Un serpente di rame", "Un altare d'oro"],
+      "correct_index": 2,
+      "source": "Numeri 21:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_143",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale segno appese Raab alla finestra?",
+      "options": ["Un ramo di palma", "Un velo bianco", "Una lampada", "Una corda scarlatta"],
+      "correct_index": 3,
+      "source": "Giosuè 2:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_144",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa usò Gedeone per chiedere un segno con la rugiada?",
+      "options": ["Un otre", "Una pietra", "Un vello di lana", "Un mantello"],
+      "correct_index": 2,
+      "source": "Giudici 6:37 (TNM) - jw.org"
+    },
+    {
+      "id": "q_145",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Con quale arma improvvisata Sansone abbatté 1.000 uomini?",
+      "options": ["Fionda", "Pungolo per buoi", "Palo", "Mascella d'asino"],
+      "correct_index": 3,
+      "source": "Giudici 15:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_146",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Di quale materiale era fatta principalmente l'arca del patto?",
+      "options": ["Legno di acacia", "Marmo", "Legno di cipresso", "Legno di cedro"],
+      "correct_index": 0,
+      "source": "Esodo 25:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_147",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa c'era sopra il coperchio dell'Arca?",
+      "options": ["Due cherubini d'oro", "Un'aquila", "Due leoni", "Una lampada"],
+      "correct_index": 0,
+      "source": "Esodo 25:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_148",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quanti bracci aveva in totale il candelabro, contando il fusto centrale con la sua lampada?",
+      "options": ["5", "10", "7", "12"],
+      "correct_index": 2,
+      "source": "Esodo 25:37 (TNM) - jw.org"
+    },
+    {
+      "id": "q_149",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa vide Baldassarre scrivere sulla parete?",
+      "options": ["Una spada", "Un angelo", "Il dorso di una mano", "Un fuoco"],
+      "correct_index": 2,
+      "source": "Daniele 5:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_150",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa chiese Erodiade tramite sua figlia?",
+      "options": ["Una collana d'oro", "La testa di Giovanni", "Metà del regno", "Il trono"],
+      "correct_index": 1,
+      "source": "Matteo 14:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_151",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nella parabola, su che cosa costruì la casa l'uomo saggio?",
+      "options": ["Sulla roccia", "Sulla sabbia", "Sul monte", "Presso il fiume"],
+      "correct_index": 0,
+      "source": "Matteo 7:24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_152",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nella parabola, di quale seme parla Gesù come tra i più piccoli?",
+      "options": ["Senape", "Orzo", "Grano", "Lino"],
+      "correct_index": 0,
+      "source": "Matteo 13:31, 32 (TNM) - jw.org"
+    },
+    {
+      "id": "q_153",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa si strappò in due alla morte di Gesù?",
+      "options": ["Il velo di Maria", "La cortina del santuario", "La veste di Gesù", "Il rotolo della Legge"],
+      "correct_index": 1,
+      "source": "Matteo 27:51 (TNM) - jw.org"
+    },
+    {
+      "id": "q_154",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fecero i soldati con la veste senza cuciture di Gesù?",
+      "options": ["La vendettero", "La strapparono", "La bruciarono", "La tirarono a sorte"],
+      "correct_index": 3,
+      "source": "Giovanni 19:23, 24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_155",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nell'armatura di Efesini 6, che cos'è lo scudo?",
+      "options": ["Della verità", "Della speranza", "Della pace", "Della fede"],
+      "correct_index": 3,
+      "source": "Efesini 6:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_156",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nell'armatura di Efesini 6, che cosa rappresenta la spada?",
+      "options": ["La salvezza", "La giustizia", "La fede", "La parola di Dio"],
+      "correct_index": 3,
+      "source": "Efesini 6:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_157",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Con quale legno Noè costruì l'arca?",
+      "options": ["Cedro", "Acacia", "Legno resinoso", "Olivo"],
+      "correct_index": 2,
+      "source": "Genesi 6:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_158",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa diede Giuda a Tamar come garanzia, oltre al cordoncino e al bastone?",
+      "options": ["Una collana", "Il suo anello con sigillo", "Un capretto", "Il mantello"],
+      "correct_index": 1,
+      "source": "Genesi 38:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_159",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa nascose Rachele nel basto del cammello?",
+      "options": ["Un rotolo", "Le statuette familiari", "Oro", "Una coppa d'argento"],
+      "correct_index": 1,
+      "source": "Genesi 31:34 (TNM) - jw.org"
+    },
+    {
+      "id": "q_160",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa fu messo nel sacco di Beniamino?",
+      "options": ["Le statuette", "La coppa d'argento di Giuseppe", "Una collana d'oro", "L'anello del Faraone"],
+      "correct_index": 1,
+      "source": "Genesi 44:2, 12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_161",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Con che cosa Iael uccise Sisera?",
+      "options": ["Una spada", "Un picchetto da tenda", "Una macina", "Una lancia"],
+      "correct_index": 1,
+      "source": "Giudici 4:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_162",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa fece galleggiare Eliseo?",
+      "options": ["Una moneta", "Una spada", "Un'anfora", "La testa di una scure"],
+      "correct_index": 3,
+      "source": "2 Re 6:5, 6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_163",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa mise Ezechia, per ordine di Isaia, sul foruncolo?",
+      "options": ["Miele", "Balsamo", "Olio e vino", "Un impacco di fichi secchi"],
+      "correct_index": 3,
+      "source": "2 Re 20:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_164",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Quante colonne di rame Salomone eresse davanti al tempio, chiamate Iachin e Boaz?",
+      "options": ["7", "12", "2", "4"],
+      "correct_index": 2,
+      "source": "1 Re 7:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_165",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa Geremia si mise sul collo come simbolo di sottomissione?",
+      "options": ["Un giogo", "Una catena d'oro", "Un sacco", "Una corda"],
+      "correct_index": 0,
+      "source": "Geremia 27:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_166",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Quanti anelli d'oro servivano per trasportare l'Arca?",
+      "options": ["4", "6", "8", "2"],
+      "correct_index": 0,
+      "source": "Esodo 25:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_167",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa usò Gesù per lavare e asciugare i piedi dei discepoli, oltre all'acqua?",
+      "options": ["Un panno di porpora", "Il suo mantello", "Una spugna", "Un asciugamano"],
+      "correct_index": 3,
+      "source": "Giovanni 13:4, 5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_168",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa trovò Pietro nella bocca di un pesce?",
+      "options": ["Una perla", "Un anello", "Una moneta", "Una chiave"],
+      "correct_index": 2,
+      "source": "Matteo 17:27 (TNM) - jw.org"
+    },
+    {
+      "id": "q_169",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "In quanti giorni creativi Geova preparò la terra, prima del giorno di riposo?",
+      "options": ["10", "5", "6", "7"],
+      "correct_index": 2,
+      "source": "Genesi 1:31; 2:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_170",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Per quanti giorni e notti Mosè rimase sul monte Sinai la prima volta?",
+      "options": ["40", "30", "7", "12"],
+      "correct_index": 0,
+      "source": "Esodo 24:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_171",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti giorni marciarono gli israeliti intorno a Gerico?",
+      "options": ["10", "3", "40", "7"],
+      "correct_index": 3,
+      "source": "Giosuè 6:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_172",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Dopo quanti giorni dalla nascita si circoncideva un maschio?",
+      "options": ["40", "8", "7", "14"],
+      "correct_index": 1,
+      "source": "Levitico 12:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_173",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti anni aveva Gesù quando Giuseppe e Maria lo ritrovarono nel tempio?",
+      "options": ["12", "15", "8", "30"],
+      "correct_index": 0,
+      "source": "Luca 2:42-46 (TNM) - jw.org"
+    },
+    {
+      "id": "q_174",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Circa quanti anni aveva Gesù quando iniziò il ministero?",
+      "options": ["40", "33", "25", "30"],
+      "correct_index": 3,
+      "source": "Luca 3:23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_175",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "In quale giorno dopo la morte fu risuscitato Gesù?",
+      "options": ["Il quarantesimo", "Il terzo", "Il settimo", "Il secondo"],
+      "correct_index": 1,
+      "source": "1 Corinti 15:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_176",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Da quanti giorni era morto Lazzaro quando Gesù lo risuscitò?",
+      "options": ["7", "4", "3", "2"],
+      "correct_index": 1,
+      "source": "Giovanni 11:39 (TNM) - jw.org"
+    },
+    {
+      "id": "q_177",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Per quanti giorni Gesù digiunò nel deserto?",
+      "options": ["7", "3", "40", "50"],
+      "correct_index": 2,
+      "source": "Matteo 4:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_178",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Per quanti giorni Gesù apparve ai discepoli prima di salire in cielo?",
+      "options": ["50", "7", "3", "40"],
+      "correct_index": 3,
+      "source": "Atti 1:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_179",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Noè quando venne il Diluvio?",
+      "options": ["700", "950", "600", "500"],
+      "correct_index": 2,
+      "source": "Genesi 7:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_180",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni visse in totale Noè?",
+      "options": ["930", "600", "969", "950"],
+      "correct_index": 3,
+      "source": "Genesi 9:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_181",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Abraamo quando nacque Isacco?",
+      "options": ["120", "75", "100", "90"],
+      "correct_index": 2,
+      "source": "Genesi 21:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_182",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Sara quando morì?",
+      "options": ["110", "175", "127", "100"],
+      "correct_index": 2,
+      "source": "Genesi 23:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_183",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Giuseppe quando si presentò davanti al Faraone?",
+      "options": ["17", "30", "40", "25"],
+      "correct_index": 1,
+      "source": "Genesi 41:46 (TNM) - jw.org"
+    },
+    {
+      "id": "q_184",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni di abbondanza predisse Giuseppe?",
+      "options": ["7", "10", "3", "14"],
+      "correct_index": 0,
+      "source": "Genesi 41:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_185",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Mosè quando parlò al Faraone?",
+      "options": ["40", "80", "120", "60"],
+      "correct_index": 1,
+      "source": "Esodo 7:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_186",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "A quanti anni morì Mosè?",
+      "options": ["80", "110", "120", "137"],
+      "correct_index": 2,
+      "source": "Deuteronomio 34:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_187",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "A quanti anni morì Giosuè?",
+      "options": ["110", "120", "130", "100"],
+      "correct_index": 0,
+      "source": "Giosuè 24:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_188",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Ogni quanti anni si celebrava il Giubileo?",
+      "options": ["100°", "40°", "7°", "50°"],
+      "correct_index": 3,
+      "source": "Levitico 25:10, 11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_189",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Davide quando diventò re?",
+      "options": ["30", "25", "40", "17"],
+      "correct_index": 0,
+      "source": "2 Samuele 5:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_190",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni regnò Davide?",
+      "options": ["20", "40", "55", "33"],
+      "correct_index": 1,
+      "source": "2 Samuele 5:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_191",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni durò la desolazione predetta da Geremia?",
+      "options": ["40", "50", "400", "70"],
+      "correct_index": 3,
+      "source": "Geremia 25:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_192",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante volte al giorno Daniele pregava in ginocchio?",
+      "options": ["7", "5", "2", "3"],
+      "correct_index": 3,
+      "source": "Daniele 6:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_193",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti giorni concesse Giona a Ninive nel suo annuncio?",
+      "options": ["70", "7", "3", "40"],
+      "correct_index": 3,
+      "source": "Giona 3:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_194",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti giorni passò Saulo senza vedere dopo la visione?",
+      "options": ["1", "7", "3", "40"],
+      "correct_index": 2,
+      "source": "Atti 9:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_195",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "In quale giorno del mese cadeva il Giorno di Espiazione?",
+      "options": ["14 del primo mese", "15 del settimo mese", "10 del settimo mese", "1° del primo mese"],
+      "correct_index": 2,
+      "source": "Levitico 16:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_196",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni era malata la donna che toccò la veste di Gesù?",
+      "options": ["18", "12", "38", "7"],
+      "correct_index": 1,
+      "source": "Marco 5:25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_197",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Da quanti anni era malato l'uomo guarito presso la piscina di Betzata?",
+      "options": ["18", "12", "40", "38"],
+      "correct_index": 3,
+      "source": "Giovanni 5:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_198",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni aveva Anna, la profetessa vedova, quando vide Gesù?",
+      "options": ["84", "64", "100", "74"],
+      "correct_index": 0,
+      "source": "Luca 2:36, 37 (TNM) - jw.org"
+    },
+    {
+      "id": "q_199",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "In quanti anni Salomone costruì il tempio?",
+      "options": ["20", "40", "7", "13"],
+      "correct_index": 2,
+      "source": "1 Re 6:38 (TNM) - jw.org"
+    },
+    {
+      "id": "q_200",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni impiegò Salomone a costruire la propria casa?",
+      "options": ["13", "7", "20", "10"],
+      "correct_index": 0,
+      "source": "1 Re 7:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_201",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "In quanti giorni furono ricostruite le mura di Gerusalemme con Neemia?",
+      "options": ["52", "70", "120", "40"],
+      "correct_index": 0,
+      "source": "Neemia 6:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_202",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni regnò Manasse?",
+      "options": ["55", "29", "31", "40"],
+      "correct_index": 0,
+      "source": "2 Re 21:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_203",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni aveva Giosia quando diventò re?",
+      "options": ["7", "8", "12", "16"],
+      "correct_index": 1,
+      "source": "2 Re 22:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_204",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Per quanto tempo restò l'arca del patto in casa di Obed-Edom?",
+      "options": ["1 anno", "7 mesi", "20 anni", "3 mesi"],
+      "correct_index": 3,
+      "source": "2 Samuele 6:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_205",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Per quanti mesi l'Arca rimase nel territorio dei filistei?",
+      "options": ["12", "7", "4", "3"],
+      "correct_index": 1,
+      "source": "1 Samuele 6:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_206",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni servì Giacobbe in tutto per le due mogli?",
+      "options": ["7", "20", "10", "14"],
+      "correct_index": 3,
+      "source": "Genesi 29:20-30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_207",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti «tempi» passarono su Nabucodonosor?",
+      "options": ["3", "7", "4", "10"],
+      "correct_index": 1,
+      "source": "Daniele 4:25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_208",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanto tempo rimase Paolo a Corinto secondo Atti 18?",
+      "options": ["1 anno e 6 mesi", "2 anni", "3 anni", "3 mesi"],
+      "correct_index": 0,
+      "source": "Atti 18:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_209",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Per quanto tempo non piovve ai giorni di Elia, secondo Giacomo?",
+      "options": ["2 anni", "7 anni", "3 anni e 6 mesi", "1 anno"],
+      "correct_index": 2,
+      "source": "Giacomo 5:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_210",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni visse Adamo?",
+      "options": ["930", "912", "950", "969"],
+      "correct_index": 0,
+      "source": "Genesi 5:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_211",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanto durò il regno di Saul, secondo Atti 13:21?",
+      "options": ["33 anni", "55 anni", "40 anni", "20 anni"],
+      "correct_index": 2,
+      "source": "Atti 13:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_212",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni visse Isacco?",
+      "options": ["175", "180", "137", "147"],
+      "correct_index": 1,
+      "source": "Genesi 35:28 (TNM) - jw.org"
+    },
+    {
+      "id": "q_213",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Chi guidò il gruppo di studio biblico formato negli anni 1870?",
+      "options": ["Charles T. Russell", "Frederick W. Franz", "Nathan H. Knorr", "Joseph F. Rutherford"],
+      "correct_index": 0,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_214",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Chi succedette a Russell alla guida dell'opera nel 1917?",
+      "options": ["N. H. Barbour", "Joseph F. Rutherford", "Nathan H. Knorr", "Milton Henschel"],
+      "correct_index": 1,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_215",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Chi divenne presidente nel 1942?",
+      "options": ["Charles T. Russell", "Nathan H. Knorr", "Joseph F. Rutherford", "Frederick W. Franz"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_216",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Quale opera audiovisiva iniziò a essere proiettata nel 1914?",
+      "options": ["L'Arpa di Dio", "La Bibbia in azione", "Fotodramma della Creazione", "JW Broadcasting"],
+      "correct_index": 2,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_217",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "In quale stato americano si formò il primo gruppo di studio di Russell?",
+      "options": ["Ohio", "Pennsylvania", "New York", "Texas"],
+      "correct_index": 1,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_218",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "In quale quartiere di New York si trasferì la sede principale nel 1909?",
+      "options": ["Queens", "Manhattan", "Bronx", "Brooklyn"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_219",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Quale rivista esce dal 1879?",
+      "options": ["L'Età d'Oro", "Consolazione", "La Torre di Guardia", "Svegliatevi!"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_220",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Come si chiama il luogo di adorazione dei Testimoni di Geova, nome usato dal 1935?",
+      "options": ["Cappella", "Sala del Regno", "Casa Biblica", "Tempio"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_221",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Come si chiama la scuola per missionari istituita nel 1943?",
+      "options": ["Betel", "Sion", "Berea", "Galaad"],
+      "correct_index": 3,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_222",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Il primo gruppo di studio di Russell era a...",
+      "options": ["Cedar Point", "Columbus", "Allegheny", "Brooklyn"],
+      "correct_index": 2,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_223",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno fu fondata la Zion's Watch Tower Tract Society?",
+      "options": ["1881", "1919", "1870", "1909"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_224",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno la Società ottenne il riconoscimento giuridico?",
+      "options": ["1900", "1879", "1884", "1914"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_225",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale fu il primo volume della serie pubblicato nel 1886?",
+      "options": ["Rivendicazione", "Il Divin Piano delle Età", "L'Arpa di Dio", "Ricchezza"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_226",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città si trovava la prima filiale, aperta nel 1900?",
+      "options": ["Londra", "Berlino", "Toronto", "Parigi"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_227",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno morì Charles T. Russell?",
+      "options": ["1931", "1916", "1919", "1914"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_228",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale rivista comparve nel 1919 accanto alla Torre di Guardia?",
+      "options": ["Consolation", "The Golden Age", "Herald of the Morning", "Zion's Watch Tower"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_229",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno Rutherford tenne il primo discorso biblico alla radio?",
+      "options": ["1922", "1933", "1914", "1942"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_230",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Come si chiamava la prima stazione radio della Società?",
+      "options": ["BBC", "WJZ", "WKDA", "WBBR"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_231",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale mese del 1931 fu adottato il nome Testimoni di Geova?",
+      "options": ["Ottobre", "Gennaio", "Luglio", "Aprile"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_232",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale strumento si usava negli anni '30 per far ascoltare discorsi registrati?",
+      "options": ["Il fonografo", "Il proiettore di diapositive", "Il televisore", "Il registratore a cassette"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_233",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città si tenne l'assemblea del 1935 che chiarì chi è la «grande moltitudine»?",
+      "options": ["New York", "Columbus", "Cedar Point", "Washington"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_234",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno morì Joseph F. Rutherford?",
+      "options": ["1961", "1942", "1950", "1931"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_235",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno fu presentato il Corso di Ministero Teocratico?",
+      "options": ["1935", "1977", "1959", "1943"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_236",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città fu presentata nel 1950 la TNM delle Scritture Greche Cristiane?",
+      "options": ["Columbus", "Chicago", "New York", "Londra"],
+      "correct_index": 2,
+      "source": "jw.org - Presentata 75 anni fa la prima TNM delle Scritture Greche"
+    },
+    {
+      "id": "q_237",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Chi annunciò la TNM delle Scritture Greche nel 1950?",
+      "options": ["Joseph Rutherford", "Charles Russell", "Nathan Knorr", "Samuel Herd"],
+      "correct_index": 2,
+      "source": "jw.org - Presentata 75 anni fa la prima TNM delle Scritture Greche"
+    },
+    {
+      "id": "q_238",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno uscì in inglese la TNM completa?",
+      "options": ["1967", "1984", "1961", "1950"],
+      "correct_index": 2,
+      "source": "jw.org - Presentata 75 anni fa la prima TNM delle Scritture Greche"
+    },
+    {
+      "id": "q_239",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città si tenne nel 1958 una grande assemblea internazionale con oltre 250.000 presenti?",
+      "options": ["New York", "Londra", "Varsavia", "Roma"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_240",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale paese si tennero tre grandi assemblee internazionali nel 1989?",
+      "options": ["Russia", "Polonia", "Germania Est", "Italia"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_241",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Con quale direttore dell'Herald of the Morning collaborò inizialmente Russell?",
+      "options": ["N. H. Barbour", "A. H. Macmillan", "W. E. Van Amburgh", "G. Storrs"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_242",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale città si tenne nel 1893 la prima grande assemblea citata?",
+      "options": ["Chicago", "Pittsburgh", "Boston", "Brooklyn"],
+      "correct_index": 0,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_243",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale stato morì Russell durante un viaggio in treno?",
+      "options": ["California", "Kansas", "Texas", "Ohio"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_244",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Quale libro presentato nel 1917 provocò forti dissensi?",
+      "options": ["Riches", "Three Worlds", "The Harp of God", "The Finished Mystery"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_245",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno la Società cominciò a stampare in proprio a Brooklyn?",
+      "options": ["1950", "1909", "1931", "1920"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_246",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Quale libro scrisse Russell insieme a Barbour, uscito nel 1877?",
+      "options": ["Deliverance", "The Harp of God", "Three Worlds", "Creation"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_247",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale città nel 1959 iniziò la Scuola di Ministero del Regno?",
+      "options": ["Wallkill", "South Lansing", "Patterson", "Warwick"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_248",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno fu inaugurata a New York la prima Sala delle Assemblee?",
+      "options": ["1958", "1986", "1977", "1965"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_249",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale paese iniziò nel 1967 una lunga persecuzione dei Testimoni?",
+      "options": ["Spagna", "Grecia", "Malawi", "Cuba"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_250",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno iniziò la Scuola del Servizio di Pioniere?",
+      "options": ["1965", "1959", "1987", "1977"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_251",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno i proclamatori superarono per la prima volta i 4 milioni?",
+      "options": ["1990", "1985", "1975", "2000"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_252",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno uscì in italiano la TNM delle Scritture Greche Cristiane?",
+      "options": ["1971", "1950", "1967", "1963"],
+      "correct_index": 3,
+      "source": "jw.org - Presentata la Traduzione del Nuovo Mondo (edizione riveduta)"
+    },
+    {
+      "id": "q_253",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno i testimoni di lingua italiana ricevettero la TNM completa?",
+      "options": ["2017", "1967", "1961", "1984"],
+      "correct_index": 1,
+      "source": "jw.org - Presentata la Traduzione del Nuovo Mondo (edizione riveduta)"
+    },
+    {
+      "id": "q_254",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale città fu presentata nel 2017 la TNM riveduta in italiano?",
+      "options": ["Milano", "Bologna", "Torino", "Roma"],
+      "correct_index": 3,
+      "source": "jw.org - Presentata la Traduzione del Nuovo Mondo (edizione riveduta)"
+    },
+    {
+      "id": "q_255",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Quale membro del Corpo Direttivo presentò la TNM riveduta in italiano?",
+      "options": ["Samuel Herd", "David Splane", "Stephen Lett", "Anthony Morris"],
+      "correct_index": 0,
+      "source": "jw.org - Presentata la Traduzione del Nuovo Mondo (edizione riveduta)"
+    },
+    {
+      "id": "q_256",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In che anno furono inviati i primi sorveglianti viaggianti a visitare le congregazioni?",
+      "options": ["1894", "1881", "1919", "1909"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_257",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Qual è il primo libro della Bibbia?",
+      "options": ["Genesi", "Matteo", "Salmi", "Esodo"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_258",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Come viene chiamato nella TNM il cosiddetto Nuovo Testamento?",
+      "options": ["Scritture Aramaiche", "Scritture Ebraiche", "Libri apostolici", "Scritture Greche Cristiane"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_259",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Come viene chiamato nella TNM il cosiddetto Antico Testamento?",
+      "options": ["Scritture Greche Cristiane", "Scritture antiche", "Scritture Ebraico-Aramaiche", "Libri della Legge"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_260",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro contiene 150 componimenti, molti di Davide?",
+      "options": ["Cantico dei Cantici", "Proverbi", "Salmi", "Ecclesiaste"],
+      "correct_index": 2,
+      "source": "Salmo 150:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_261",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale preghiera modello inizia con «Padre nostro che sei nei cieli»? La preghiera si trova in...",
+      "options": ["Matteo 6", "Atti 4", "Marco 1", "Giovanni 17"],
+      "correct_index": 0,
+      "source": "Matteo 6:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_262",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale di questi è uno dei quattro Vangeli?",
+      "options": ["Giuda", "Romani", "Atti", "Luca"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_263",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro segue i Vangeli?",
+      "options": ["Ebrei", "Romani", "Atti", "Rivelazione"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_264",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro viene dopo Genesi?",
+      "options": ["Esodo", "Giosuè", "Numeri", "Levitico"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_265",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Matteo 22:37, con che cosa si deve amare Geova, oltre che con cuore e anima?",
+      "options": ["La voce", "La ricchezza", "La mente", "Le opere"],
+      "correct_index": 2,
+      "source": "Matteo 22:37 (TNM) - jw.org"
+    },
+    {
+      "id": "q_266",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Giovanni 3:16, Dio ha tanto amato...",
+      "options": ["gli angeli", "il mondo", "i discepoli", "Israele"],
+      "correct_index": 1,
+      "source": "Giovanni 3:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_267",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo 1 Giovanni 4:8, Dio è...",
+      "options": ["potenza", "luce", "amore", "fuoco"],
+      "correct_index": 2,
+      "source": "1 Giovanni 4:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_268",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Salmo 37:29, chi possederà la terra?",
+      "options": ["I giusti", "I forti", "I ricchi", "I saggi"],
+      "correct_index": 0,
+      "source": "Salmo 37:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_269",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Salmo 119:105, la parola di Dio è una lampada per...",
+      "options": ["la mia casa", "il mio piede", "i miei occhi", "il mio popolo"],
+      "correct_index": 1,
+      "source": "Salmo 119:105 (TNM) - jw.org"
+    },
+    {
+      "id": "q_270",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quanti libri hanno le Scritture Greche Cristiane?",
+      "options": ["22", "39", "29", "27"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_271",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quanti libri hanno le Scritture Ebraico-Aramaiche?",
+      "options": ["36", "46", "39", "27"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_272",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale appellativo indica il «re di Salem» in Ebrei 7?",
+      "options": ["Balac", "Melchisedec", "Abimelec", "Adonizedec"],
+      "correct_index": 1,
+      "source": "Ebrei 7:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_273",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro si trova il «frutto dello spirito»?",
+      "options": ["Romani", "Efesini", "Galati", "Colossesi"],
+      "correct_index": 2,
+      "source": "Galati 5:22, 23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_274",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale capitolo di 1 Corinti si descrive l'amore che è paziente e benigno?",
+      "options": ["7", "13", "15", "1"],
+      "correct_index": 1,
+      "source": "1 Corinti 13:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_275",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro contiene le parole «Per ogni cosa c'è un tempo»?",
+      "options": ["Giobbe", "Proverbi", "Ecclesiaste", "Salmi"],
+      "correct_index": 2,
+      "source": "Ecclesiaste 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_276",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro si legge: «Confida in Geova con tutto il cuore»?",
+      "options": ["Rut", "Proverbi", "Isaia", "Salmi"],
+      "correct_index": 1,
+      "source": "Proverbi 3:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_277",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale profeta scrisse che le spade diventeranno vomeri (cap. 2)?",
+      "options": ["Geremia", "Amos", "Isaia", "Ezechiele"],
+      "correct_index": 2,
+      "source": "Isaia 2:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_278",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale profeta predisse che il Messia sarebbe venuto da Betlemme?",
+      "options": ["Malachia", "Gioele", "Michea", "Osea"],
+      "correct_index": 2,
+      "source": "Michea 5:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_279",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro c'è il grande sogno dell'immagine con la testa d'oro?",
+      "options": ["Daniele", "Ezechiele", "Genesi", "Zaccaria"],
+      "correct_index": 0,
+      "source": "Daniele 2:32 (TNM) - jw.org"
+    },
+    {
+      "id": "q_280",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro si parla dei quattro cavalieri?",
+      "options": ["Giuda", "Daniele", "Gioele", "Rivelazione"],
+      "correct_index": 3,
+      "source": "Rivelazione 6:2-8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_281",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale capitolo di Matteo inizia il Sermone del Monte?",
+      "options": ["5", "1", "24", "13"],
+      "correct_index": 0,
+      "source": "Matteo 5:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_282",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene subito dopo Atti?",
+      "options": ["Romani", "1 Corinti", "Galati", "Ebrei"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_283",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene subito prima di Rivelazione?",
+      "options": ["Ebrei", "2 Pietro", "3 Giovanni", "Giuda"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_284",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale di questi libri non nomina espressamente Geova, pur mostrando la sua guida?",
+      "options": ["Giona", "Rut", "Aggeo", "Ester"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_285",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Chi scrisse il libro di Atti?",
+      "options": ["Pietro", "Marco", "Paolo", "Luca"],
+      "correct_index": 3,
+      "source": "Atti 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_286",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Rivelazione 21:4, che cosa non ci sarà più?",
+      "options": ["La notte", "Il lavoro", "La pioggia", "La morte"],
+      "correct_index": 3,
+      "source": "Rivelazione 21:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_287",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Matteo 24:14, che cosa sarà predicato in tutta la terra abitata?",
+      "options": ["La storia d'Israele", "La Legge di Mosè", "La buona notizia del Regno", "La fine del sabato"],
+      "correct_index": 2,
+      "source": "Matteo 24:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_288",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Qual è il capitolo più lungo dei Salmi?",
+      "options": ["78", "150", "89", "119"],
+      "correct_index": 3,
+      "source": "Salmo 119:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_289",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Qual è il salmo più breve?",
+      "options": ["1", "117", "134", "23"],
+      "correct_index": 1,
+      "source": "Salmo 117:1, 2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_290",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Quale libro delle Scritture Ebraiche ha un solo capitolo?",
+      "options": ["Abdia", "Naum", "Giona", "Aggeo"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_291",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Quale di queste lettere ha un solo capitolo?",
+      "options": ["Filemone", "1 Pietro", "Colossesi", "Tito"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_292",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "In quale anno fu pubblicata l'edizione inglese riveduta della TNM usata come base per quella italiana del 2017?",
+      "options": ["2000", "1984", "2008", "2013"],
+      "correct_index": 3,
+      "source": "jw.org - Presentata la Traduzione del Nuovo Mondo (edizione riveduta)"
+    },
+    {
+      "id": "q_293",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale di questi libri è una lettera di Paolo?",
+      "options": ["Romani", "Giuda", "Giacomo", "Rivelazione"],
+      "correct_index": 0,
+      "source": "Romani 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_294",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Qual è il primo dei quattro Vangeli?",
+      "options": ["Giovanni", "Matteo", "Marco", "Luca"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_295",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene subito dopo Deuteronomio?",
+      "options": ["Giudici", "Giosuè", "Rut", "Numeri"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_296",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Giacomo 4:8, se ci avviciniamo a Dio, lui...",
+      "options": ["ci darà fama", "si avvicinerà a noi", "ci arricchirà", "ci manderà un angelo"],
+      "correct_index": 1,
+      "source": "Giacomo 4:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_297",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Atti 20:35, c'è più felicità nel dare che nel...",
+      "options": ["possedere", "ricevere", "parlare", "lavorare"],
+      "correct_index": 1,
+      "source": "Atti 20:35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_298",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene subito dopo i Salmi?",
+      "options": ["Proverbi", "Ecclesiaste", "Isaia", "Giobbe"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_299",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Quale libro viene subito prima di Matteo nella TNM?",
+      "options": ["Aggeo", "Zaccaria", "Daniele", "Malachia"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_300",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro viene subito dopo il Vangelo di Matteo?",
+      "options": ["Luca", "Marco", "Atti", "Giovanni"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_301",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città fu portato Daniele in esilio?",
+      "options": ["Babilonia", "Susa", "Tiro", "Ninive"],
+      "correct_index": 0,
+      "source": "Daniele 1:1-6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_302",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Da quale paese uscirono gli israeliti nell'Esodo?",
+      "options": ["Assiria", "Egitto", "Moab", "Babilonia"],
+      "correct_index": 1,
+      "source": "Esodo 12:41 (TNM) - jw.org"
+    },
+    {
+      "id": "q_303",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Su quale mare Gesù calmò una violenta tempesta?",
+      "options": ["Mar Morto", "Mar Rosso", "Mare di Galilea", "Mar Grande"],
+      "correct_index": 2,
+      "source": "Matteo 8:23-27 (TNM) - jw.org"
+    },
+    {
+      "id": "q_304",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Appena fuori di quale città fu messo a morte Gesù?",
+      "options": ["Gerico", "Nazaret", "Gerusalemme", "Betlemme"],
+      "correct_index": 2,
+      "source": "Ebrei 13:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_305",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Quale città fu distrutta insieme a Sodoma con fuoco e zolfo?",
+      "options": ["Gerico", "Ninive", "Gomorra", "Ai"],
+      "correct_index": 2,
+      "source": "Genesi 19:24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_306",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale regione si trovava Nazaret?",
+      "options": ["Samaria", "Giudea", "Galilea", "Perea"],
+      "correct_index": 2,
+      "source": "Matteo 2:22, 23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_307",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale regione si trovava Betlemme?",
+      "options": ["Samaria", "Decapoli", "Giudea", "Galilea"],
+      "correct_index": 2,
+      "source": "Matteo 2:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_308",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Da quale monte Gesù salì al cielo?",
+      "options": ["Monte Tabor", "Monte Sinai", "Monte Carmelo", "Monte degli Ulivi"],
+      "correct_index": 3,
+      "source": "Atti 1:9-12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_309",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "In quale città si trovava il tempio costruito da Salomone?",
+      "options": ["Ebron", "Gerusalemme", "Samaria", "Silo"],
+      "correct_index": 1,
+      "source": "2 Cronache 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_310",
+      "category_id": "geografia",
+      "difficulty": "facile",
+      "question": "Il buon Samaritano: l'uomo assalito scendeva da Gerusalemme a...",
+      "options": ["Cesarea", "Gerico", "Emmaus", "Betlemme"],
+      "correct_index": 1,
+      "source": "Luca 10:30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_311",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città si trovava il tabernacolo ai giorni di Samuele fanciullo?",
+      "options": ["Gabaon", "Ghilgal", "Betel", "Silo"],
+      "correct_index": 3,
+      "source": "1 Samuele 1:24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_312",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Sopra quale monte Salomone costruì il tempio?",
+      "options": ["Nebo", "Ermon", "Moria", "Ebal"],
+      "correct_index": 2,
+      "source": "2 Cronache 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_313",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Quale fortezza conquistata da Davide fu chiamata Città di Davide?",
+      "options": ["Gat", "Sion", "Betel", "Ai"],
+      "correct_index": 1,
+      "source": "2 Samuele 5:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_314",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Davide regnò all'inizio, prima di Gerusalemme?",
+      "options": ["Silo", "Betlemme", "Rama", "Ebron"],
+      "correct_index": 3,
+      "source": "2 Samuele 5:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_315",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città aveva la sua casa il profeta Samuele?",
+      "options": ["Ghibea", "Silo", "Betlemme", "Rama"],
+      "correct_index": 3,
+      "source": "1 Samuele 7:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_316",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Da quale paese veniva Rut?",
+      "options": ["Filistea", "Ammon", "Moab", "Edom"],
+      "correct_index": 2,
+      "source": "Rut 1:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_317",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Verso quale paese si trasferì Elimelec a causa della carestia?",
+      "options": ["Moab", "Egitto", "Assiria", "Edom"],
+      "correct_index": 0,
+      "source": "Rut 1:1, 2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_318",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Nella visione di Ezechiele, verso dove scorreva l'acqua che usciva dal tempio?",
+      "options": ["Est", "Sud", "Ovest", "Nord"],
+      "correct_index": 0,
+      "source": "Ezechiele 47:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_319",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Giacobbe fece il sogno e la chiamò «casa di Dio»?",
+      "options": ["Carran", "Sichem", "Betel", "Peniel"],
+      "correct_index": 2,
+      "source": "Genesi 28:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_320",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Dove Giacobbe lottò con un angelo?",
+      "options": ["Peniel", "Betel", "Mahanaim", "Galeed"],
+      "correct_index": 0,
+      "source": "Genesi 32:30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_321",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città si stabilì Abraamo prima di entrare in Canaan?",
+      "options": ["Ninive", "Damasco", "Susa", "Haran"],
+      "correct_index": 3,
+      "source": "Genesi 11:31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_322",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale zona dell'Egitto si stabilì la famiglia di Giacobbe?",
+      "options": ["Tebe", "Menfi", "Gosen", "On"],
+      "correct_index": 2,
+      "source": "Genesi 47:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_323",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale paese fuggì Mosè dopo aver ucciso un egiziano?",
+      "options": ["Madian", "Canaan", "Moab", "Edom"],
+      "correct_index": 0,
+      "source": "Esodo 2:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_324",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Su quale monte morì Aronne?",
+      "options": ["Seir", "Nebo", "Hor", "Sinai"],
+      "correct_index": 2,
+      "source": "Numeri 20:27, 28 (TNM) - jw.org"
+    },
+    {
+      "id": "q_325",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Quale fu la prima città conquistata dopo Gerico?",
+      "options": ["Azor", "Lachis", "Gabaon", "Ai"],
+      "correct_index": 3,
+      "source": "Giosuè 8:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_326",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Quale popolazione ingannò Giosuè fingendo di venire da lontano?",
+      "options": ["Gebusei", "Gabaoniti", "Amorrei", "Ittiti"],
+      "correct_index": 1,
+      "source": "Giosuè 9:3-6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_327",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Sansone portò via le porte?",
+      "options": ["Gaza", "Gat", "Asdod", "Ecron"],
+      "correct_index": 0,
+      "source": "Giudici 16:1-3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_328",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "A quale divinità filistea era dedicato il tempio di Asdod dove fu posta l'Arca?",
+      "options": ["Dagon", "Molec", "Chemos", "Baal"],
+      "correct_index": 0,
+      "source": "1 Samuele 5:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_329",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città si trovava Paolo quando disse di appellarsi a Cesare?",
+      "options": ["Antiochia", "Roma", "Cesarea", "Gerusalemme"],
+      "correct_index": 2,
+      "source": "Atti 25:6-11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_330",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Paolo fu prigioniero in una casa presa in affitto?",
+      "options": ["Tarso", "Corinto", "Roma", "Atene"],
+      "correct_index": 2,
+      "source": "Atti 28:16, 30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_331",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Paolo resuscitò Eutico?",
+      "options": ["Filippi", "Troas", "Efeso", "Mileto"],
+      "correct_index": 1,
+      "source": "Atti 20:6-10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_332",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città Paolo fece chiamare gli anziani di Efeso?",
+      "options": ["Cos", "Rodi", "Troas", "Mileto"],
+      "correct_index": 3,
+      "source": "Atti 20:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_333",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Di quale città era Lidia, la venditrice di porpora?",
+      "options": ["Filadelfia", "Sardi", "Smirne", "Tiatira"],
+      "correct_index": 3,
+      "source": "Atti 16:14 (TNM) - jw.org"
+    },
+    {
+      "id": "q_334",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale città di Licaonia Paolo e Barnaba furono scambiati per dèi?",
+      "options": ["Listra", "Derbe", "Perge", "Iconio"],
+      "correct_index": 0,
+      "source": "Atti 14:8-12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_335",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Su quale isola Paolo e Barnaba incontrarono Elima lo stregone?",
+      "options": ["Samo", "Cipro", "Malta", "Creta"],
+      "correct_index": 1,
+      "source": "Atti 13:6-8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_336",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "In quale isola Paolo lasciò Tito?",
+      "options": ["Creta", "Patmos", "Cipro", "Chio"],
+      "correct_index": 0,
+      "source": "Tito 1:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_337",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Quale delle sette congregazioni di Rivelazione era definita né fredda né calda?",
+      "options": ["Sardi", "Smirne", "Efeso", "Laodicea"],
+      "correct_index": 3,
+      "source": "Rivelazione 3:14-16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_338",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Quale congregazione di Rivelazione aveva «lasciato l'amore» che aveva prima?",
+      "options": ["Filadelfia", "Efeso", "Pergamo", "Tiatira"],
+      "correct_index": 1,
+      "source": "Rivelazione 2:1-4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_339",
+      "category_id": "geografia",
+      "difficulty": "media",
+      "question": "Alle porte di quale città Gesù guarì il cieco Bartimeo, mentre ne usciva?",
+      "options": ["Betania", "Gerico", "Nain", "Sicar"],
+      "correct_index": 1,
+      "source": "Marco 10:46 (TNM) - jw.org"
+    },
+    {
+      "id": "q_340",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Come si chiama il monte dove avvenne la battaglia in cui morì Saul?",
+      "options": ["Carmelo", "Ghilboa", "Tabor", "Gherizim"],
+      "correct_index": 1,
+      "source": "1 Samuele 31:1-8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_341",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Su quale monte furono pronunciate le benedizioni della Legge?",
+      "options": ["Sinai", "Gherizim", "Hor", "Ebal"],
+      "correct_index": 1,
+      "source": "Deuteronomio 27:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_342",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale valle si accamparono gli israeliti quando Golia li sfidò?",
+      "options": ["Ela", "Acor", "Sorec", "Escol"],
+      "correct_index": 0,
+      "source": "1 Samuele 17:2, 40 (TNM) - jw.org"
+    },
+    {
+      "id": "q_343",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale valle fu lapidato Acan?",
+      "options": ["Acor", "Hinnom", "Ela", "Sorec"],
+      "correct_index": 0,
+      "source": "Giosuè 7:24-26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_344",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Da quale valle gli esploratori portarono un grosso grappolo d'uva?",
+      "options": ["Ela", "Acor", "Sorec", "Escol"],
+      "correct_index": 3,
+      "source": "Numeri 13:23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_345",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale valle viveva Dalila?",
+      "options": ["Sorec", "Chidron", "Escol", "Ela"],
+      "correct_index": 0,
+      "source": "Giudici 16:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_346",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Presso quale sorgente Gedeone fece la prova per scegliere i 300? La sorgente di...",
+      "options": ["Ghion", "Arod", "Dan", "En-Roghel"],
+      "correct_index": 1,
+      "source": "Giudici 7:1-7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_347",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "Presso quale sorgente Salomone fu unto re?",
+      "options": ["En-Dor", "Arod", "En-Ghedi", "Ghion"],
+      "correct_index": 3,
+      "source": "1 Re 1:38, 39 (TNM) - jw.org"
+    },
+    {
+      "id": "q_348",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale città risiedeva il re Saul?",
+      "options": ["Gaza", "Tirza", "Silo", "Ghibea"],
+      "correct_index": 3,
+      "source": "1 Samuele 15:34 (TNM) - jw.org"
+    },
+    {
+      "id": "q_349",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale città Geremia comprò un campo dal cugino?",
+      "options": ["Anatot", "Betel", "Rama", "Mizpa"],
+      "correct_index": 0,
+      "source": "Geremia 32:7-9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_350",
+      "category_id": "geografia",
+      "difficulty": "difficile",
+      "question": "In quale città persiana si trovava il palazzo dove visse Ester?",
+      "options": ["Babilonia", "Susa", "Persepoli", "Ecbatana"],
+      "correct_index": 1,
+      "source": "Ester 2:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_351",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi fu la prima donna?",
+      "options": ["Rachele", "Sara", "Rebecca", "Eva"],
+      "correct_index": 3,
+      "source": "Genesi 3:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_352",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi era il figlio promesso di Abraamo e Sara?",
+      "options": ["Isacco", "Giacobbe", "Ismaele", "Esaù"],
+      "correct_index": 0,
+      "source": "Genesi 21:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_353",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi era il fratello gemello di Giacobbe?",
+      "options": ["Esaù", "Labano", "Ismaele", "Giuseppe"],
+      "correct_index": 0,
+      "source": "Genesi 25:24-26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_354",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale bambino fu trovato dalla figlia del Faraone?",
+      "options": ["Samuele", "Aronne", "Mosè", "Giuseppe"],
+      "correct_index": 2,
+      "source": "Esodo 2:5-10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_355",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi udì la voce che lo chiamava di notte nel tabernacolo?",
+      "options": ["Samuele", "Natan", "Eli", "Davide"],
+      "correct_index": 0,
+      "source": "1 Samuele 3:4-10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_356",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi fu inghiottito da un grande pesce?",
+      "options": ["Giona", "Pietro", "Amos", "Elia"],
+      "correct_index": 0,
+      "source": "Giona 1:17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_357",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi era il marito di Maria?",
+      "options": ["Zaccaria", "Giuseppe", "Cleopa", "Simeone"],
+      "correct_index": 1,
+      "source": "Matteo 1:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_358",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale apostolo tradì Gesù?",
+      "options": ["Pietro", "Matteo", "Tommaso", "Giuda Iscariota"],
+      "correct_index": 3,
+      "source": "Matteo 26:47-50 (TNM) - jw.org"
+    },
+    {
+      "id": "q_359",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi era il fratello di Pietro?",
+      "options": ["Giovanni", "Filippo", "Giacomo", "Andrea"],
+      "correct_index": 3,
+      "source": "Giovanni 1:40 (TNM) - jw.org"
+    },
+    {
+      "id": "q_360",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Quale governatore romano consegnò Gesù per essere messo a morte?",
+      "options": ["Ponzio Pilato", "Erode Agrippa", "Festo", "Felice"],
+      "correct_index": 0,
+      "source": "Matteo 27:24-26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_361",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi asciugò i piedi di Gesù con i capelli dopo averli unti, secondo Giovanni 12?",
+      "options": ["Marta", "Salome", "Giovanna", "Maria di Betania"],
+      "correct_index": 3,
+      "source": "Giovanni 12:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_362",
+      "category_id": "personaggi",
+      "difficulty": "facile",
+      "question": "Chi camminò sull'acqua per andare da Gesù?",
+      "options": ["Giovanni", "Giacomo", "Andrea", "Pietro"],
+      "correct_index": 3,
+      "source": "Matteo 14:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_363",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il terzo figlio di Adamo nominato nella Bibbia?",
+      "options": ["Enos", "Set", "Cainan", "Enoc"],
+      "correct_index": 1,
+      "source": "Genesi 4:25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_364",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi «camminava con il vero Dio» e poi non fu più, perché Dio lo prese?",
+      "options": ["Enoc", "Sem", "Iared", "Lamec"],
+      "correct_index": 0,
+      "source": "Genesi 5:24 (TNM) - jw.org"
+    },
+    {
+      "id": "q_365",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi fu la moglie di Isacco?",
+      "options": ["Rebecca", "Lea", "Chetura", "Rachele"],
+      "correct_index": 0,
+      "source": "Genesi 24:67 (TNM) - jw.org"
+    },
+    {
+      "id": "q_366",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale serva di Sara partorì Ismaele?",
+      "options": ["Bila", "Agar", "Zilpa", "Debora"],
+      "correct_index": 1,
+      "source": "Genesi 16:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_367",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi fu il primogenito di Giacobbe?",
+      "options": ["Ruben", "Giuda", "Simeone", "Giuseppe"],
+      "correct_index": 0,
+      "source": "Genesi 29:32 (TNM) - jw.org"
+    },
+    {
+      "id": "q_368",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale funzionario comprò Giuseppe in Egitto?",
+      "options": ["Faraone", "Potifera", "Potifar", "Aman"],
+      "correct_index": 2,
+      "source": "Genesi 39:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_369",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era la sorella di Mosè?",
+      "options": ["Sefora", "Miriam", "Iochebed", "Elisheba"],
+      "correct_index": 1,
+      "source": "Esodo 15:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_370",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era la moglie di Mosè?",
+      "options": ["Miriam", "Acsa", "Sefora", "Raab"],
+      "correct_index": 2,
+      "source": "Esodo 2:21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_371",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quali due esploratori incoraggiarono il popolo a entrare nel paese? Giosuè e...",
+      "options": ["Caleb", "Cur", "Otniel", "Fineas"],
+      "correct_index": 0,
+      "source": "Numeri 14:6-9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_372",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale indovino sentì parlare la sua asina?",
+      "options": ["Core", "Balac", "Acan", "Balaam"],
+      "correct_index": 3,
+      "source": "Numeri 22:28 (TNM) - jw.org"
+    },
+    {
+      "id": "q_373",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi disubbidì prendendo un mantello e argento a Gerico?",
+      "options": ["Saul", "Acan", "Core", "Datan"],
+      "correct_index": 1,
+      "source": "Giosuè 7:20, 21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_374",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale giudice fece un voto che riguardava sua figlia?",
+      "options": ["Sansone", "Iefte", "Barac", "Gedeone"],
+      "correct_index": 1,
+      "source": "Giudici 11:30-35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_375",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale capo militare accompagnò Debora contro Sisera?",
+      "options": ["Barac", "Abner", "Ioab", "Gedeone"],
+      "correct_index": 0,
+      "source": "Giudici 4:6-9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_376",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale sommo sacerdote allevò Samuele?",
+      "options": ["Ahimelec", "Eli", "Abiatar", "Zadoc"],
+      "correct_index": 1,
+      "source": "1 Samuele 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_377",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il padre di Davide?",
+      "options": ["Boaz", "Chis", "Obed", "Iesse"],
+      "correct_index": 3,
+      "source": "1 Samuele 16:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_378",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale donna andò incontro a Davide con provviste per evitare spargimento di sangue?",
+      "options": ["Betsabea", "Abigail", "Abisag", "Mical"],
+      "correct_index": 1,
+      "source": "1 Samuele 25:18-23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_379",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale figlio di Davide si ribellò contro di lui?",
+      "options": ["Ioab", "Salomone", "Absalom", "Natan"],
+      "correct_index": 2,
+      "source": "2 Samuele 15:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_380",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi divise il regno per aver risposto duramente al popolo?",
+      "options": ["Abia", "Asa", "Geroboamo", "Roboamo"],
+      "correct_index": 3,
+      "source": "1 Re 12:13-16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_381",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale regina perseguitò i profeti di Geova insieme ad Acab?",
+      "options": ["Atalia", "Maaca", "Vasti", "Izebel"],
+      "correct_index": 3,
+      "source": "1 Re 18:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_382",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi successe a Elia come profeta?",
+      "options": ["Isaia", "Eliseo", "Micaia", "Ghehazi"],
+      "correct_index": 1,
+      "source": "1 Re 19:19-21 (TNM) - jw.org"
+    },
+    {
+      "id": "q_383",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale servitore di Eliseo fu colpito da lebbra per avidità?",
+      "options": ["Obadia", "Ghehazi", "Baruc", "Naaman"],
+      "correct_index": 1,
+      "source": "2 Re 5:20-27 (TNM) - jw.org"
+    },
+    {
+      "id": "q_384",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale re d'Assiria minacciò Gerusalemme al tempo di Ezechia?",
+      "options": ["Dario", "Ciro", "Nabucodonosor", "Sennacherib"],
+      "correct_index": 3,
+      "source": "2 Re 18:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_385",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale re persiano permise agli ebrei di tornare a ricostruire il tempio?",
+      "options": ["Sargon", "Serse", "Ciro", "Nabucodonosor"],
+      "correct_index": 2,
+      "source": "Esdra 1:1-3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_386",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era il cugino che allevò Ester?",
+      "options": ["Esdra", "Aman", "Mardocheo", "Neemia"],
+      "correct_index": 2,
+      "source": "Ester 2:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_387",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi erano i tre ebrei gettati nella fornace? Sadrac, Mesac e...",
+      "options": ["Daniele", "Azaria il sacerdote", "Abednego", "Baldassarre"],
+      "correct_index": 2,
+      "source": "Daniele 3:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_388",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale profeta sposò Gomer?",
+      "options": ["Amos", "Osea", "Michea", "Gioele"],
+      "correct_index": 1,
+      "source": "Osea 1:2, 3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_389",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale sommo sacerdote presiedette al processo di Gesù?",
+      "options": ["Anania", "Caiafa", "Eli", "Gamaliele"],
+      "correct_index": 1,
+      "source": "Matteo 26:57 (TNM) - jw.org"
+    },
+    {
+      "id": "q_390",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi fu costretto a portare il palo di tortura di Gesù?",
+      "options": ["Simone di Cirene", "Giuseppe d'Arimatea", "Nicodemo", "Barabba"],
+      "correct_index": 0,
+      "source": "Matteo 27:32 (TNM) - jw.org"
+    },
+    {
+      "id": "q_391",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale prigioniero fu rilasciato al posto di Gesù?",
+      "options": ["Teuda", "Bartimeo", "Barabba", "Barnaba"],
+      "correct_index": 2,
+      "source": "Matteo 27:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_392",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi vide per prima Gesù risorto, secondo Giovanni 20?",
+      "options": ["Giovanni", "Marta", "Maria Maddalena", "Pietro"],
+      "correct_index": 2,
+      "source": "Giovanni 20:14-16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_393",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale coppia mentì riguardo al ricavato di un campo?",
+      "options": ["Anania e Saffira", "Felice e Drusilla", "Erode ed Erodiade", "Aquila e Priscilla"],
+      "correct_index": 0,
+      "source": "Atti 5:1-10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_394",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale evangelizzatore spiegò Isaia all'eunuco etiope?",
+      "options": ["Barnaba", "Filippo", "Pietro", "Stefano"],
+      "correct_index": 1,
+      "source": "Atti 8:30-35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_395",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Quale soprannome significava «figlio di conforto»?",
+      "options": ["Boanerge", "Cefa", "Didimo", "Barnaba"],
+      "correct_index": 3,
+      "source": "Atti 4:36 (TNM) - jw.org"
+    },
+    {
+      "id": "q_396",
+      "category_id": "personaggi",
+      "difficulty": "media",
+      "question": "Chi era la nonna di Timoteo?",
+      "options": ["Loide", "Febe", "Eunice", "Lidia"],
+      "correct_index": 0,
+      "source": "2 Timoteo 1:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_397",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi fu chiamato «potente cacciatore in opposizione a Geova»?",
+      "options": ["Esaù", "Cus", "Nimrod", "Ismaele"],
+      "correct_index": 2,
+      "source": "Genesi 10:8, 9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_398",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi era il padre di Abraamo?",
+      "options": ["Serug", "Haran", "Tera", "Nahor"],
+      "correct_index": 2,
+      "source": "Genesi 11:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_399",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Chi fu il sacerdote che si distinse per zelo fermando un peccato con una lancia?",
+      "options": ["Itamar", "Eleazaro", "Nadab", "Fineas"],
+      "correct_index": 3,
+      "source": "Numeri 25:7, 8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_400",
+      "category_id": "personaggi",
+      "difficulty": "difficile",
+      "question": "Quale re di Basan aveva un enorme letto di ferro?",
+      "options": ["Sihon", "Agag", "Og", "Eglon"],
+      "correct_index": 2,
+      "source": "Deuteronomio 3:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_401",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale frutto Dio proibì di mangiare? Il frutto dell'albero...",
+      "options": ["di fico", "della conoscenza del bene e del male", "di olivo", "della vita"],
+      "correct_index": 1,
+      "source": "Genesi 2:16, 17 (TNM) - jw.org"
+    },
+    {
+      "id": "q_402",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale animale ingannò Eva?",
+      "options": ["Corvo", "Volpe", "Serpente", "Drago"],
+      "correct_index": 2,
+      "source": "Genesi 3:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_403",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa usarono Adamo ed Eva per coprirsi all'inizio?",
+      "options": ["Foglie di fico", "Pelli", "Lino", "Foglie di palma"],
+      "correct_index": 0,
+      "source": "Genesi 3:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_404",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa offrì Abele a Dio?",
+      "options": ["Incenso", "Primogeniti del gregge", "Oro", "Frutti della terra"],
+      "correct_index": 1,
+      "source": "Genesi 4:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_405",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale animale fu offerto al posto di Isacco?",
+      "options": ["Una colomba", "Un capretto", "Un montone", "Un toro"],
+      "correct_index": 2,
+      "source": "Genesi 22:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_406",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa usò Davide per lanciare la pietra contro Golia?",
+      "options": ["Lancia", "Arco", "Catapulta", "Fionda"],
+      "correct_index": 3,
+      "source": "1 Samuele 17:49 (TNM) - jw.org"
+    },
+    {
+      "id": "q_407",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale animale Sansone uccise a mani nude mentre andava a Timna?",
+      "options": ["Un leone", "Un lupo", "Un orso", "Un toro"],
+      "correct_index": 0,
+      "source": "Giudici 14:5, 6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_408",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa offrì Rebecca al servitore di Abraamo al pozzo?",
+      "options": ["Latte", "Acqua", "Vino", "Miele"],
+      "correct_index": 1,
+      "source": "Genesi 24:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_409",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa usarono i pescatori apostoli per pescare, secondo Matteo 4:18?",
+      "options": ["Ami", "Reti", "Nasse", "Arpioni"],
+      "correct_index": 1,
+      "source": "Matteo 4:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_410",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "In che cosa Gesù trasformò l'acqua a Cana?",
+      "options": ["Olio", "Vino", "Miele", "Latte"],
+      "correct_index": 1,
+      "source": "Giovanni 2:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_411",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Quale segno usò Giuda per tradire Gesù?",
+      "options": ["Un inchino", "Un bacio", "Un abbraccio", "Un anello"],
+      "correct_index": 1,
+      "source": "Matteo 26:48, 49 (TNM) - jw.org"
+    },
+    {
+      "id": "q_412",
+      "category_id": "oggetti",
+      "difficulty": "facile",
+      "question": "Che cosa rappresentava il pane durante il Pasto Serale del Signore?",
+      "options": ["Il corpo di Gesù", "La fede", "Il sangue di Gesù", "La Legge"],
+      "correct_index": 0,
+      "source": "Matteo 26:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_413",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale uccello Noè mandò fuori per primo?",
+      "options": ["Colomba", "Gufo", "Aquila", "Corvo"],
+      "correct_index": 3,
+      "source": "Genesi 8:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_414",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Con che cosa fu costruita la torre di Babele al posto delle pietre?",
+      "options": ["Legno", "Marmo", "Bronzo", "Mattoni"],
+      "correct_index": 3,
+      "source": "Genesi 11:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_415",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Per che cosa Esaù vendette la primogenitura?",
+      "options": ["Un mantello", "Pane e minestra di lenticchie", "Argento", "Un capretto"],
+      "correct_index": 1,
+      "source": "Genesi 25:34 (TNM) - jw.org"
+    },
+    {
+      "id": "q_416",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nel primo sogno di Giuseppe, che cosa fecero i covoni dei fratelli?",
+      "options": ["Seccarono", "Presero fuoco", "Si moltiplicarono", "Si inchinarono"],
+      "correct_index": 3,
+      "source": "Genesi 37:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_417",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nel sogno del Faraone, oltre alle vacche, che cosa apparve?",
+      "options": ["Grappoli d'uva", "Pesci", "Spighe di grano", "Fichi"],
+      "correct_index": 2,
+      "source": "Genesi 41:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_418",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale piaga fu la prima in Egitto?",
+      "options": ["Tenebre", "Grandine", "Acqua in sangue", "Rane"],
+      "correct_index": 2,
+      "source": "Esodo 7:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_419",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale fu la decima piaga?",
+      "options": ["Foruncoli", "Morte dei primogeniti", "Locuste", "Tenebre"],
+      "correct_index": 1,
+      "source": "Esodo 12:29 (TNM) - jw.org"
+    },
+    {
+      "id": "q_420",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa cadde sull'accampamento oltre alla manna, come carne?",
+      "options": ["Quaglie", "Anatre", "Colombe", "Pernici"],
+      "correct_index": 0,
+      "source": "Esodo 16:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_421",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa colpì Mosè per far uscire acqua?",
+      "options": ["Un pozzo", "Una roccia", "Un albero", "Il terreno"],
+      "correct_index": 1,
+      "source": "Esodo 17:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_422",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Dove si trovava il bacino di rame del tabernacolo?",
+      "options": ["Nel Santissimo", "Fuori dall'accampamento", "Tra la tenda e l'altare", "Accanto all'Arca"],
+      "correct_index": 2,
+      "source": "Esodo 30:18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_423",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa si trovava sulla tavola nel Santo del tabernacolo?",
+      "options": ["La Legge", "Manna", "Pane di presentazione", "Incenso"],
+      "correct_index": 2,
+      "source": "Esodo 25:30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_424",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Su che cosa si bruciava l'incenso nel Santo?",
+      "options": ["Altare d'oro", "Candelabro", "Bacino", "Altare di rame"],
+      "correct_index": 0,
+      "source": "Esodo 30:1-3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_425",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Con quale mezzo gli israeliti segnalavano la partenza del campo, secondo Numeri 10?",
+      "options": ["Fuochi", "Bandiere rosse", "Trombe d'argento", "Tamburi"],
+      "correct_index": 2,
+      "source": "Numeri 10:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_426",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa usò Raab per calare le spie dalla finestra?",
+      "options": ["Una scala", "Una cesta", "Una rete", "Una corda"],
+      "correct_index": 3,
+      "source": "Giosuè 2:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_427",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa appiccò Sansone ai campi filistei usando animali? Legò torce alle code di...",
+      "options": ["asini", "volpi", "capre", "cani"],
+      "correct_index": 1,
+      "source": "Giudici 15:4, 5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_428",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa mangiò Sansone trovandolo nella carcassa di un leone?",
+      "options": ["Fichi", "Manna", "Pane", "Miele"],
+      "correct_index": 3,
+      "source": "Giudici 14:8, 9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_429",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa Gionatan diede a Davide come segno di amicizia, tra le altre cose?",
+      "options": ["Il suo manto", "Una corona", "Un cavallo", "Un anello d'oro"],
+      "correct_index": 0,
+      "source": "1 Samuele 18:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_430",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa lanciò Saul contro Davide?",
+      "options": ["Lancia", "Spada", "Freccia", "Pietra"],
+      "correct_index": 0,
+      "source": "1 Samuele 18:10, 11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_431",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale parte del corpo di Absalom rimase impigliata in un grande albero?",
+      "options": ["La spada", "Il mantello", "Il piede", "La testa"],
+      "correct_index": 3,
+      "source": "2 Samuele 18:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_432",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa lasciò cadere Elia a Eliseo?",
+      "options": ["Il suo manto", "Un rotolo", "La cintura", "Il suo bastone"],
+      "correct_index": 0,
+      "source": "2 Re 2:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_433",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa aumentò miracolosamente per la vedova con Eliseo?",
+      "options": ["Vino", "Miele", "Grano", "Olio"],
+      "correct_index": 3,
+      "source": "2 Re 4:2-7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_434",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa bruciò il re Ioiachim dopo averlo tagliato?",
+      "options": ["Il rotolo di Geremia", "Un decreto persiano", "L'arca", "La legge di Mosè"],
+      "correct_index": 0,
+      "source": "Geremia 36:23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_435",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fu chiesto a Ezechiele di mangiare in visione?",
+      "options": ["Un fico", "Un pane d'oro", "Una pietra", "Un rotolo"],
+      "correct_index": 3,
+      "source": "Ezechiele 3:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_436",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fece crescere Geova per fare ombra a Giona?",
+      "options": ["Una pianta di zucca", "Una palma", "Una vite", "Un fico"],
+      "correct_index": 0,
+      "source": "Giona 4:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_437",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa portarono in dono gli astrologi, oltre a oro e olibano?",
+      "options": ["Porpora", "Mirra", "Nardo", "Argento"],
+      "correct_index": 1,
+      "source": "Matteo 2:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_438",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nella parabola delle vergini, che cosa mancava alle cinque stolte?",
+      "options": ["Olio", "Vesti", "Denaro", "Lampade"],
+      "correct_index": 0,
+      "source": "Matteo 25:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_439",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Nella parabola, quale moneta perse la donna?",
+      "options": ["Un talento", "Un siclo", "Un denario", "Una dracma"],
+      "correct_index": 3,
+      "source": "Luca 15:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_440",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa fu dato al figlio prodigo al ritorno, oltre alla veste e ai sandali?",
+      "options": ["Una corona", "Una borsa", "Una cintura", "Un anello"],
+      "correct_index": 3,
+      "source": "Luca 15:22 (TNM) - jw.org"
+    },
+    {
+      "id": "q_441",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa mise la vedova povera nella cassa?",
+      "options": ["Una collana", "Due monetine", "Un siclo", "Dieci dracme"],
+      "correct_index": 1,
+      "source": "Luca 21:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_442",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Di che materiale era il vaso del costoso olio profumato versato su Gesù?",
+      "options": ["Legno", "Oro", "Alabastro", "Rame"],
+      "correct_index": 2,
+      "source": "Marco 14:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_443",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Che cosa Gesù rovesciò nel tempio?",
+      "options": ["Le lampade", "I tavoli dei cambiamonete", "Gli altari", "Le colonne"],
+      "correct_index": 1,
+      "source": "Matteo 21:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_444",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Quale albero Gesù fece seccare?",
+      "options": ["Un cedro", "Un sicomoro", "Un olivo", "Un fico"],
+      "correct_index": 3,
+      "source": "Matteo 21:19 (TNM) - jw.org"
+    },
+    {
+      "id": "q_445",
+      "category_id": "oggetti",
+      "difficulty": "media",
+      "question": "Da quale albero Zaccheo guardò Gesù?",
+      "options": ["Sicomoro", "Palma", "Fico", "Olivo"],
+      "correct_index": 0,
+      "source": "Luca 19:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_446",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa mise Giacobbe sulle mani per sembrare Esaù?",
+      "options": ["Lana di pecora", "Guanti di lino", "Pelli di capretto", "Fango"],
+      "correct_index": 2,
+      "source": "Genesi 27:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_447",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa mise Mical nel letto per far credere che Davide ci fosse?",
+      "options": ["Un tronco", "Un otre", "La statua di un idolo", "Un sacco di grano"],
+      "correct_index": 2,
+      "source": "1 Samuele 19:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_448",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Quale spada fu consegnata a Davide a Nob?",
+      "options": ["Quella di Golia", "Quella di Gionatan", "Quella di Gedeone", "Quella di Saul"],
+      "correct_index": 0,
+      "source": "1 Samuele 21:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_449",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Con che cosa fu ucciso il re Eglon?",
+      "options": ["Picchetto", "Macina", "Spada a doppio taglio", "Lancia"],
+      "correct_index": 2,
+      "source": "Giudici 3:16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_450",
+      "category_id": "oggetti",
+      "difficulty": "difficile",
+      "question": "Che cosa una donna gettò sulla testa di Abimelec?",
+      "options": ["Una giara", "Una freccia", "Una macina superiore", "Un mattone"],
+      "correct_index": 2,
+      "source": "Giudici 9:53 (TNM) - jw.org"
+    },
+    {
+      "id": "q_451",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "In quale giorno creativo Dio creò l'uomo?",
+      "options": ["Settimo", "Quinto", "Sesto", "Primo"],
+      "correct_index": 2,
+      "source": "Genesi 1:26-31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_452",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quale giorno della settimana era santo per Israele?",
+      "options": ["Settimo", "Terzo", "Primo", "Sesto"],
+      "correct_index": 0,
+      "source": "Esodo 20:10 (TNM) - jw.org"
+    },
+    {
+      "id": "q_453",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti erano i Comandamenti scritti sulle tavole?",
+      "options": ["12", "613", "10", "7"],
+      "correct_index": 2,
+      "source": "Deuteronomio 10:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_454",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quante furono le piaghe sull'Egitto?",
+      "options": ["12", "10", "7", "9"],
+      "correct_index": 1,
+      "source": "Esodo 7:14–12:30 (TNM) - jw.org"
+    },
+    {
+      "id": "q_455",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti figli maschi ebbe Giacobbe?",
+      "options": ["12", "7", "70", "10"],
+      "correct_index": 0,
+      "source": "Genesi 35:22 (TNM) - jw.org"
+    },
+    {
+      "id": "q_456",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti apostoli scelse Gesù?",
+      "options": ["7", "12", "70", "10"],
+      "correct_index": 1,
+      "source": "Luca 6:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_457",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quante persone si salvarono nell'arca?",
+      "options": ["12", "8", "2", "7"],
+      "correct_index": 1,
+      "source": "1 Pietro 3:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_458",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quante vacche grasse vide il Faraone in sogno?",
+      "options": ["12", "7", "10", "3"],
+      "correct_index": 1,
+      "source": "Genesi 41:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_459",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti uomini vide Nabucodonosor camminare nella fornace?",
+      "options": ["3", "2", "4", "1"],
+      "correct_index": 2,
+      "source": "Daniele 3:25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_460",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quante volte bisognava perdonare, secondo Gesù a Pietro?",
+      "options": ["10 volte", "3 volte", "Fino a 77 volte", "7 volte"],
+      "correct_index": 2,
+      "source": "Matteo 18:21, 22 (TNM) - jw.org"
+    },
+    {
+      "id": "q_461",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti lebbrosi guarì Gesù in Luca 17?",
+      "options": ["10", "2", "7", "12"],
+      "correct_index": 0,
+      "source": "Luca 17:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_462",
+      "category_id": "date",
+      "difficulty": "facile",
+      "question": "Quanti lebbrosi tornarono a ringraziare?",
+      "options": ["9", "1", "2", "3"],
+      "correct_index": 1,
+      "source": "Luca 17:15-18 (TNM) - jw.org"
+    },
+    {
+      "id": "q_463",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Per quanti anni gli israeliti mangiarono la manna?",
+      "options": ["7", "40", "70", "12"],
+      "correct_index": 1,
+      "source": "Esodo 16:35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_464",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti esploratori furono mandati in Canaan?",
+      "options": ["70", "12", "10", "2"],
+      "correct_index": 1,
+      "source": "Numeri 13:2-16 (TNM) - jw.org"
+    },
+    {
+      "id": "q_465",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Per quanti giorni esplorarono il paese?",
+      "options": ["30", "7", "40", "12"],
+      "correct_index": 2,
+      "source": "Numeri 13:25 (TNM) - jw.org"
+    },
+    {
+      "id": "q_466",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante volte Gerico fu circondata il settimo giorno?",
+      "options": ["1", "12", "3", "7"],
+      "correct_index": 3,
+      "source": "Giosuè 6:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_467",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti uomini rimasero a Gedeone dopo la selezione?",
+      "options": ["300", "10.000", "32.000", "3.000"],
+      "correct_index": 0,
+      "source": "Giudici 7:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_468",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante pecore aveva l'uomo che ne perse una?",
+      "options": ["1.000", "50", "100", "10"],
+      "correct_index": 2,
+      "source": "Luca 15:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_469",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante dracme aveva la donna che ne perse una?",
+      "options": ["100", "12", "7", "10"],
+      "correct_index": 3,
+      "source": "Luca 15:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_470",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante vergini c'erano nella parabola?",
+      "options": ["10", "5", "12", "7"],
+      "correct_index": 0,
+      "source": "Matteo 25:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_471",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti pani furono usati per sfamare i 4.000?",
+      "options": ["2", "5", "12", "7"],
+      "correct_index": 3,
+      "source": "Matteo 15:34 (TNM) - jw.org"
+    },
+    {
+      "id": "q_472",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti cesti di avanzi si raccolsero dopo i 5.000?",
+      "options": ["2", "12", "7", "5"],
+      "correct_index": 1,
+      "source": "Matteo 14:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_473",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quante giare di pietra c'erano a Cana?",
+      "options": ["6", "7", "3", "12"],
+      "correct_index": 0,
+      "source": "Giovanni 2:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_474",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti discepoli Gesù mandò avanti a due a due in Luca 10?",
+      "options": ["12", "70", "50", "120"],
+      "correct_index": 1,
+      "source": "Luca 10:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_475",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Circa quante persone si battezzarono a Pentecoste?",
+      "options": ["5.000", "120", "3.000", "500"],
+      "correct_index": 2,
+      "source": "Atti 2:41 (TNM) - jw.org"
+    },
+    {
+      "id": "q_476",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Circa quante persone erano riunite prima di Pentecoste, secondo Atti 1?",
+      "options": ["12", "120", "3.000", "500"],
+      "correct_index": 1,
+      "source": "Atti 1:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_477",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "A quanti fratelli contemporaneamente apparve Gesù risorto?",
+      "options": ["120", "70", "Più di 500", "3.000"],
+      "correct_index": 2,
+      "source": "1 Corinti 15:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_478",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti sigillati menziona Rivelazione 7?",
+      "options": ["12.000", "3.000", "100.000", "144.000"],
+      "correct_index": 3,
+      "source": "Rivelazione 7:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_479",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni dura il Regno di Cristo menzionato in Rivelazione 20?",
+      "options": ["1.000", "40", "100", "144"],
+      "correct_index": 0,
+      "source": "Rivelazione 20:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_480",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni di afflizione in Egitto furono predetti ad Abraamo?",
+      "options": ["70", "480", "400", "40"],
+      "correct_index": 2,
+      "source": "Genesi 15:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_481",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Abraamo quando lasciò Haran?",
+      "options": ["75", "100", "99", "70"],
+      "correct_index": 0,
+      "source": "Genesi 12:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_482",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Isacco quando sposò Rebecca?",
+      "options": ["60", "100", "30", "40"],
+      "correct_index": 3,
+      "source": "Genesi 25:20 (TNM) - jw.org"
+    },
+    {
+      "id": "q_483",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Isacco quando nacquero i gemelli?",
+      "options": ["75", "40", "60", "100"],
+      "correct_index": 2,
+      "source": "Genesi 25:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_484",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni aveva Giuseppe quando pascolava con i fratelli all'inizio del racconto?",
+      "options": ["17", "12", "30", "20"],
+      "correct_index": 0,
+      "source": "Genesi 37:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_485",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "A quanti anni morì Giuseppe?",
+      "options": ["110", "120", "147", "130"],
+      "correct_index": 0,
+      "source": "Genesi 50:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_486",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quanti anni visse Abraamo?",
+      "options": ["127", "180", "137", "175"],
+      "correct_index": 3,
+      "source": "Genesi 25:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_487",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quale mese fu reso il primo dell'anno in occasione dell'Esodo?",
+      "options": ["Abib (nisan)", "Adar", "Tishri", "Sivan"],
+      "correct_index": 0,
+      "source": "Esodo 13:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_488",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quale festa ricordava la salvezza degli ebrei dal complotto di Aman?",
+      "options": ["Capanne", "Dedicazione", "Pasqua", "Purim"],
+      "correct_index": 3,
+      "source": "Ester 9:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_489",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Durante quale festa gli israeliti vivevano in ripari di rami?",
+      "options": ["Pasqua", "Purim", "Settimane", "Capanne"],
+      "correct_index": 3,
+      "source": "Levitico 23:42 (TNM) - jw.org"
+    },
+    {
+      "id": "q_490",
+      "category_id": "date",
+      "difficulty": "media",
+      "question": "Quale giorno del 7° mese iniziava la Festa delle Capanne?",
+      "options": ["1", "15", "14", "10"],
+      "correct_index": 1,
+      "source": "Levitico 23:34 (TNM) - jw.org"
+    },
+    {
+      "id": "q_491",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni avevano i leviti quando il servizio iniziava secondo Numeri 4?",
+      "options": ["25", "50", "20", "30"],
+      "correct_index": 3,
+      "source": "Numeri 4:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_492",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni regnò Salomone?",
+      "options": ["55", "20", "40", "33"],
+      "correct_index": 2,
+      "source": "1 Re 11:42 (TNM) - jw.org"
+    },
+    {
+      "id": "q_493",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni regnò Ezechia a Gerusalemme?",
+      "options": ["31", "29", "15", "40"],
+      "correct_index": 1,
+      "source": "2 Re 18:2 (TNM) - jw.org"
+    },
+    {
+      "id": "q_494",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni regnò Giosia?",
+      "options": ["40", "8", "29", "31"],
+      "correct_index": 3,
+      "source": "2 Re 22:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_495",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni aveva Manasse quando diventò re?",
+      "options": ["12", "25", "7", "8"],
+      "correct_index": 0,
+      "source": "2 Re 21:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_496",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti uomini dell'esercito assiro furono abbattuti in una notte?",
+      "options": ["10.000", "144.000", "70.000", "185.000"],
+      "correct_index": 3,
+      "source": "2 Re 19:35 (TNM) - jw.org"
+    },
+    {
+      "id": "q_497",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quante città di rifugio c'erano?",
+      "options": ["3", "6", "7", "12"],
+      "correct_index": 1,
+      "source": "Numeri 35:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_498",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanti anni Giacobbe disse di avere davanti al Faraone?",
+      "options": ["147", "110", "130", "175"],
+      "correct_index": 2,
+      "source": "Genesi 47:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_499",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Per quanti giorni Mosè fu pianto nelle pianure di Moab?",
+      "options": ["30", "7", "70", "40"],
+      "correct_index": 0,
+      "source": "Deuteronomio 34:8 (TNM) - jw.org"
+    },
+    {
+      "id": "q_500",
+      "category_id": "date",
+      "difficulty": "difficile",
+      "question": "Quanto tempo Maria rimase presso Elisabetta?",
+      "options": ["6 mesi", "1 mese", "40 giorni", "Circa 3 mesi"],
+      "correct_index": 3,
+      "source": "Luca 1:56 (TNM) - jw.org"
+    },
+    {
+      "id": "q_501",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "In quale decennio dell'Ottocento Russell iniziò lo studio biblico di gruppo?",
+      "options": ["Anni 1850", "Anni 1890", "Anni 1870", "Anni 1830"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_502",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Che cosa stampava la Società per annunciare il messaggio fin dal 1881?",
+      "options": ["Dischi", "Volantini", "Francobolli", "Manifesti cinematografici"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_503",
+      "category_id": "storia_tdg",
+      "difficulty": "facile",
+      "question": "Quale mezzo di comunicazione rappresentava la stazione WBBR?",
+      "options": ["Radio", "Giornale", "Televisione", "Cinema"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_504",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale verità il gruppo di Russell riconobbe nel 1872?",
+      "options": ["La scelta del nome", "Il valore del riscatto di Cristo", "La scuola missionaria", "La predicazione alla radio"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_505",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Che cosa capirono circa il ritorno di Cristo nei primi anni 1870?",
+      "options": ["Che sarebbe avvenuto a Roma", "Che era già finito", "Che non ci sarebbe stato", "Che sarebbe stato invisibile"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_506",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "A quale anno collegava la fine dei tempi dei Gentili l'articolo di Russell del 1876?",
+      "options": ["1900", "1975", "1925", "1914"],
+      "correct_index": 3,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_507",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale mese del 1879 uscì il primo numero di Zion's Watch Tower?",
+      "options": ["Gennaio", "Luglio", "Aprile", "Dicembre"],
+      "correct_index": 1,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_508",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale paese arrivò la rivista nel 1883?",
+      "options": ["Brasile", "Cina", "India", "Giappone"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_509",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale paese africano fu raggiunto da un opuscolo nel 1884?",
+      "options": ["Liberia", "Egitto", "Congo", "Kenya"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_510",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale stato la Società fu riconosciuta giuridicamente nel 1884?",
+      "options": ["New Jersey", "Ohio", "New York", "Pennsylvania"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_511",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Chi era presidente della Società nel 1884?",
+      "options": ["Charles T. Russell", "Joseph F. Rutherford", "Nathan H. Knorr", "N. H. Barbour"],
+      "correct_index": 0,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_512",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quanti paesi operavano gli Studenti Biblici nel 1900?",
+      "options": ["200", "100", "10", "28"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_513",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quanti paesi predicavano gli Studenti Biblici nel 1914?",
+      "options": ["12", "150", "229", "43"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_514",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale giorno della settimana si incoraggiò nel 1903 la distribuzione di volantini di casa in casa?",
+      "options": ["Domenica", "Venerdì", "Lunedì", "Sabato"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_515",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Dove cominciarono a essere pubblicati regolarmente i sermoni di Russell nel 1904?",
+      "options": ["Alla radio", "Su dischi", "Sui giornali", "In televisione"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_516",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale città fu presentato a gennaio 1914 il Fotodramma?",
+      "options": ["New York", "Londra", "Columbus", "Chicago"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_517",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Circa quanti spettatori al giorno raggiungeva il Fotodramma?",
+      "options": ["3.000", "35.000", "500", "1.000.000"],
+      "correct_index": 1,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_518",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quando Rutherford diventò presidente?",
+      "options": ["Gennaio 1917", "Luglio 1919", "Luglio 1931", "Ottobre 1916"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_519",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale sede fu chiusa nell'agosto 1918?",
+      "options": ["Columbus", "Allegheny", "Brooklyn", "Londra"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_520",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che mese del 1919 i dirigenti imprigionati furono rilasciati su cauzione?",
+      "options": ["Settembre", "Marzo", "Dicembre", "Gennaio"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_521",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Dove si tenne l'assemblea del settembre 1922?",
+      "options": ["New York", "Cedar Point", "Washington", "Columbus"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_522",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno iniziò a trasmettere la stazione WBBR?",
+      "options": ["1942", "1924", "1933", "1914"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_523",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quanti piani aveva lo stabilimento tipografico di Brooklyn entrato in funzione nel 1927?",
+      "options": ["30", "2", "15", "8"],
+      "correct_index": 3,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_524",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale disposizione terminò nel 1932?",
+      "options": ["La scuola di Galaad", "La predicazione di casa in casa", "Gli «anziani elettivi»", "La Sala del Regno"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_525",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale paese i Testimoni furono messi al bando nel 1933 e molti finirono nei lager?",
+      "options": ["Germania", "Messico", "Canada", "Brasile"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_526",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Nel 1933, quante emittenti radio usava la Società per le conferenze bibliche?",
+      "options": ["2.000", "40", "403", "4"],
+      "correct_index": 2,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_527",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Che cosa si usava nel 1936 per pubblicizzare i discorsi?",
+      "options": ["Messaggi telefonici", "Spot televisivi", "Cartelli pubblicitari", "Palloncini"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_528",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale libro si usava per studi di gruppo nel 1936?",
+      "options": ["L'Arpa di Dio", "Creazione", "Ricchezza", "Liberazione"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_529",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quali assemblee nacquero nel 1938, poi chiamate di circoscrizione?",
+      "options": ["Assemblee speciali di Betel", "Adunanze annuali", "Assemblee di zona", "Congressi mondiali"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_530",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale attività diventò regolare nel 1940?",
+      "options": ["Offrire le riviste per strada", "Lo studio online", "Trasmettere in televisione", "La predicazione telefonica"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_531",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale massimo di Testimoni si raggiunse nel 1941, in cifra tonda?",
+      "options": ["10.000", "Oltre 1 milione", "500.000", "Oltre 100.000"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_532",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale traduzione della Bibbia in inglese stampò la Società nel 1942?",
+      "options": ["Revised Standard", "New International", "King James Version", "Douay"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_533",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quale giorno iniziò il primo corso di Galaad nel 1943?",
+      "options": ["14 giugno", "26 luglio", "1º gennaio", "1º febbraio"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_534",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale paese revocò il bando sui Testimoni nel giugno 1943?",
+      "options": ["Spagna", "Russia", "Germania", "Australia"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_535",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale rivista iniziò a uscire con il nome attuale nel 1946?",
+      "options": ["Svegliatevi!", "L'Annuario", "La Torre di Guardia", "Il Ministero del Regno"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_536",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale programma di addestramento iniziò il 1º settembre 1953?",
+      "options": ["Per le costruzioni", "Per la predicazione di casa in casa", "Per i traduttori", "Per la radio"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_537",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quante ore di predicazione furono superate nel 1957?",
+      "options": ["10 milioni", "100 milioni", "1 miliardo", "1 milione"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_538",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale massimo di presenti si registrò a New York nel 1958?",
+      "options": ["7.528", "253.922", "1.000.000", "82.075"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_539",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quante altre lingue uscì la TNM nel 1963?",
+      "options": ["6", "20", "2", "50"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_540",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale traguardo di Testimoni fu superato nel 1963?",
+      "options": ["Quattro milioni", "Centomila", "Un milione", "Dieci milioni"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_541",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale traguardo superarono gli studi biblici a domicilio nel 1969?",
+      "options": ["Un milione", "Dieci milioni", "Cinque milioni", "Centomila"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_542",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Che cosa iniziò a ruotare ogni anno dal 1971?",
+      "options": ["La scuola di Galaad", "La presidenza del Corpo Direttivo", "La stampa delle riviste", "La sede delle assemblee"],
+      "correct_index": 1,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_543",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Dal 1972, a chi fu affidata la sorveglianza delle congregazioni?",
+      "options": ["A un solo sorvegliante", "Ai pionieri", "Ai missionari", "A un corpo di anziani"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_544",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In quanti comitati fu suddiviso il lavoro del Corpo Direttivo dal 1976?",
+      "options": ["Sei", "Dieci", "Dodici", "Due"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_545",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Da chi fu affidata la sorveglianza delle filiali dal 1976? A un...",
+      "options": ["Comitato", "Missionario", "Sorvegliante di circoscrizione", "Singolo presidente"],
+      "correct_index": 0,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_546",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "In che anno morì Nathan H. Knorr?",
+      "options": ["1969", "1992", "1977", "1942"],
+      "correct_index": 2,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_547",
+      "category_id": "storia_tdg",
+      "difficulty": "media",
+      "question": "Quale traguardo di proclamatori si superò nel 1985?",
+      "options": ["6 milioni", "8 milioni", "3 milioni", "1 milione"],
+      "correct_index": 2,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_548",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quante copie fu distribuito un opuscolo in Gran Bretagna nel 1881?",
+      "options": ["3.000", "30.000", "3.000.000", "300.000"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_549",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "In quale città fu costruita la Casa Biblica nel 1889?",
+      "options": ["Londra", "Brooklyn", "Columbus", "Allegheny"],
+      "correct_index": 3,
+      "source": "jw.org - Importanti avvenimenti della storia moderna dei testimoni di Geova"
+    },
+    {
+      "id": "q_550",
+      "category_id": "storia_tdg",
+      "difficulty": "difficile",
+      "question": "Quante persone si battezzarono alla grande assemblea di Chicago del 1893?",
+      "options": ["1.000", "70", "7", "360"],
+      "correct_index": 1,
+      "source": "jw.org - Sviluppo e crescita nei tempi moderni"
+    },
+    {
+      "id": "q_551",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Chi scrisse la maggior parte delle lettere delle Scritture Greche?",
+      "options": ["Pietro", "Giovanni", "Giacomo", "Paolo"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_552",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale di questi libri appartiene alle Scritture Ebraiche?",
+      "options": ["Atti", "Romani", "Giacomo", "Isaia"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_553",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale di questi libri appartiene alle Scritture Greche Cristiane?",
+      "options": ["Gioele", "Ester", "Ebrei", "Rut"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_554",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro racconta la creazione?",
+      "options": ["Genesi", "Giobbe", "Esodo", "Atti"],
+      "correct_index": 0,
+      "source": "Genesi 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_555",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro racconta l'uscita dall'Egitto?",
+      "options": ["Giudici", "Numeri", "Esodo", "Giosuè"],
+      "correct_index": 2,
+      "source": "Esodo 12:51 (TNM) - jw.org"
+    },
+    {
+      "id": "q_556",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale libro è noto per i detti saggi di Salomone?",
+      "options": ["Proverbi", "Giobbe", "Lamentazioni", "Salmi"],
+      "correct_index": 0,
+      "source": "Proverbi 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_557",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Genesi 1:1, in principio Dio creò...",
+      "options": ["i cieli e la terra", "l'uomo e la donna", "la luce e le tenebre", "gli angeli"],
+      "correct_index": 0,
+      "source": "Genesi 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_558",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Quale dei Vangeli inizia con «In principio era la Parola»?",
+      "options": ["Giovanni", "Matteo", "Marco", "Luca"],
+      "correct_index": 0,
+      "source": "Giovanni 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_559",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Matteo 6:9, di chi deve essere santificato il nome?",
+      "options": ["Di Davide", "Di Mosè", "Del Padre", "Degli angeli"],
+      "correct_index": 2,
+      "source": "Matteo 6:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_560",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Giovanni 17:3, la vita eterna implica conoscere il solo vero Dio e...",
+      "options": ["Mosè", "la Legge", "gli angeli", "Gesù Cristo"],
+      "correct_index": 3,
+      "source": "Giovanni 17:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_561",
+      "category_id": "scritture",
+      "difficulty": "facile",
+      "question": "Secondo Filippesi 4:13, «per ogni cosa ho forza grazie a...»",
+      "options": ["colui che mi dà potenza", "la mia esperienza", "i miei amici", "la Legge"],
+      "correct_index": 0,
+      "source": "Filippesi 4:13 (TNM) - jw.org"
+    },
+    {
+      "id": "q_562",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Levitico?",
+      "options": ["Esodo", "Numeri", "Deuteronomio", "Giosuè"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_563",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Numeri?",
+      "options": ["Deuteronomio", "Levitico", "Giosuè", "Giudici"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_564",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Giosuè?",
+      "options": ["Giudici", "Rut", "Numeri", "1 Samuele"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_565",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Giudici?",
+      "options": ["Giobbe", "1 Samuele", "Ester", "Rut"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_566",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Esdra?",
+      "options": ["Aggeo", "Neemia", "Ester", "Giobbe"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_567",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Giobbe?",
+      "options": ["Isaia", "Salmi", "Proverbi", "Ester"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_568",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Isaia?",
+      "options": ["Daniele", "Ezechiele", "Geremia", "Lamentazioni"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_569",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Geremia?",
+      "options": ["Ezechiele", "Osea", "Lamentazioni", "Daniele"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_570",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Ezechiele?",
+      "options": ["Lamentazioni", "Osea", "Daniele", "Gioele"],
+      "correct_index": 2,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_571",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Osea?",
+      "options": ["Amos", "Gioele", "Giona", "Abdia"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_572",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Romani?",
+      "options": ["Atti", "Efesini", "Galati", "1 Corinti"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_573",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Galati?",
+      "options": ["Filippesi", "Romani", "Colossesi", "Efesini"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_574",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro viene dopo Ebrei?",
+      "options": ["Giuda", "1 Pietro", "Filemone", "Giacomo"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_575",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quanti libri delle Scritture Greche sono Vangeli?",
+      "options": ["7", "4", "5", "3"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_576",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quanti libri di Samuele ci sono?",
+      "options": ["2", "4", "1", "3"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_577",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quante lettere portano il nome di Giovanni?",
+      "options": ["2", "1", "5", "3"],
+      "correct_index": 3,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_578",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quante lettere portano il nome di Pietro?",
+      "options": ["1", "2", "4", "3"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_579",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro è composto di canti di dolore per la distruzione di Gerusalemme?",
+      "options": ["Lamentazioni", "Ecclesiaste", "Cantico dei Cantici", "Abacuc"],
+      "correct_index": 0,
+      "source": "Lamentazioni 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_580",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro Geova pone a un uomo domande sulla creazione dalla tempesta?",
+      "options": ["Daniele", "Giona", "Isaia", "Giobbe"],
+      "correct_index": 3,
+      "source": "Giobbe 38:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_581",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro si legge la profezia del servitore «trafitto per le nostre trasgressioni»?",
+      "options": ["Malachia", "Isaia", "Zaccaria", "Geremia"],
+      "correct_index": 1,
+      "source": "Isaia 53:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_582",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale profeta annunciò che il re sarebbe venuto su un asino?",
+      "options": ["Aggeo", "Zaccaria", "Malachia", "Amos"],
+      "correct_index": 1,
+      "source": "Zaccaria 9:9 (TNM) - jw.org"
+    },
+    {
+      "id": "q_583",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale profeta scrisse che lo spirito sarebbe stato versato su ogni genere di persone?",
+      "options": ["Naum", "Sofonia", "Gioele", "Abdia"],
+      "correct_index": 2,
+      "source": "Gioele 2:28 (TNM) - jw.org"
+    },
+    {
+      "id": "q_584",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale libro dice che il giusto vivrà per la sua fedeltà?",
+      "options": ["Giona", "Naum", "Abacuc", "Aggeo"],
+      "correct_index": 2,
+      "source": "Abacuc 2:4 (TNM) - jw.org"
+    },
+    {
+      "id": "q_585",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale profeta era un pastore di Tecoa?",
+      "options": ["Amos", "Sofonia", "Michea", "Osea"],
+      "correct_index": 0,
+      "source": "Amos 1:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_586",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale libro si trova «Non con un esercito né con la forza, ma con il mio spirito»?",
+      "options": ["Aggeo", "Zaccaria", "Esdra", "Isaia"],
+      "correct_index": 1,
+      "source": "Zaccaria 4:6 (TNM) - jw.org"
+    },
+    {
+      "id": "q_587",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale lettera dice che la fede senza opere è morta?",
+      "options": ["1 Pietro", "Giuda", "Romani", "Giacomo"],
+      "correct_index": 3,
+      "source": "Giacomo 2:26 (TNM) - jw.org"
+    },
+    {
+      "id": "q_588",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Quale capitolo di Ebrei elenca molti esempi di fede?",
+      "options": ["5", "13", "1", "11"],
+      "correct_index": 3,
+      "source": "Ebrei 11:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_589",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale lettera si parla dell'armatura completa di Dio?",
+      "options": ["Colossesi", "Tito", "Efesini", "Filippesi"],
+      "correct_index": 2,
+      "source": "Efesini 6:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_590",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "In quale capitolo di Matteo si trova il segno della presenza di Gesù?",
+      "options": ["5", "28", "24", "13"],
+      "correct_index": 2,
+      "source": "Matteo 24:3 (TNM) - jw.org"
+    },
+    {
+      "id": "q_591",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Proverbi 27:11, sii saggio, figlio mio, e rallegra...",
+      "options": ["il tuo re", "i tuoi amici", "il mio cuore", "la tua casa"],
+      "correct_index": 2,
+      "source": "Proverbi 27:11 (TNM) - jw.org"
+    },
+    {
+      "id": "q_592",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Isaia 40:31, chi spera in Geova si innalzerà con ali come le...",
+      "options": ["rondini", "aquile", "colombe", "cicogne"],
+      "correct_index": 1,
+      "source": "Isaia 40:31 (TNM) - jw.org"
+    },
+    {
+      "id": "q_593",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Salmo 23:1, «Geova è il mio...»",
+      "options": ["Pastore", "Scudo", "Giudice", "Re"],
+      "correct_index": 0,
+      "source": "Salmo 23:1 (TNM) - jw.org"
+    },
+    {
+      "id": "q_594",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Ecclesiaste 9:5, i morti...",
+      "options": ["vedono tutto", "vegliano", "pregano", "non sanno nulla"],
+      "correct_index": 3,
+      "source": "Ecclesiaste 9:5 (TNM) - jw.org"
+    },
+    {
+      "id": "q_595",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo 1 Pietro 5:7, gettate su di lui tutte le vostre...",
+      "options": ["opere", "ansie", "parole", "ricchezze"],
+      "correct_index": 1,
+      "source": "1 Pietro 5:7 (TNM) - jw.org"
+    },
+    {
+      "id": "q_596",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Ebrei 4:12, la parola di Dio è viva e...",
+      "options": ["potente", "segreta", "silenziosa", "antica"],
+      "correct_index": 0,
+      "source": "Ebrei 4:12 (TNM) - jw.org"
+    },
+    {
+      "id": "q_597",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Romani 6:23, il salario che il peccato paga è...",
+      "options": ["la malattia", "la povertà", "la morte", "la solitudine"],
+      "correct_index": 2,
+      "source": "Romani 6:23 (TNM) - jw.org"
+    },
+    {
+      "id": "q_598",
+      "category_id": "scritture",
+      "difficulty": "media",
+      "question": "Secondo Atti 24:15, ci sarà una risurrezione sia dei giusti che degli...",
+      "options": ["angeli", "ingiusti", "antenati", "stranieri"],
+      "correct_index": 1,
+      "source": "Atti 24:15 (TNM) - jw.org"
+    },
+    {
+      "id": "q_599",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Quale libro ha 66 capitoli?",
+      "options": ["Ezechiele", "Isaia", "Geremia", "Salmi"],
+      "correct_index": 1,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    },
+    {
+      "id": "q_600",
+      "category_id": "scritture",
+      "difficulty": "difficile",
+      "question": "Quanti capitoli ha Genesi?",
+      "options": ["50", "66", "24", "40"],
+      "correct_index": 0,
+      "source": "Traduzione del Nuovo Mondo (TNM) - jw.org"
+    }
+  ]
+}
